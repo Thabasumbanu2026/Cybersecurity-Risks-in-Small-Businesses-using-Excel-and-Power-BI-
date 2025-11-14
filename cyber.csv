@@ -1,0 +1,1001 @@
+business_id,business_size,industry,risk_type,cause,impact_level,financial_loss_est,incident_date,mitigation_status
+SB0001,Small,Hospitality,Password Compromise,Unauthorized Access,Low,3871,4/28/2024,Not Mitigated
+SB0002,Micro,Retail,Ransomware,Poor Network Security,High,47002,9/2/2023,In Progress
+SB0003,Small,Logistics,DDoS Attack,Weak Passwords,Medium,23626,7/16/2023,In Progress
+SB0004,Small,Retail,Password Compromise,Unpatched Vulnerabilities,Low,11521,10/1/2025,Not Mitigated
+SB0005,Small,Education,Ransomware,Unauthorized Access,Low,44410,5/3/2023,In Progress
+SB0006,Micro,Manufacturing,DDoS Attack,Unauthorized Access,Medium,2132,12/8/2023,In Progress
+SB0007,Small,Finance,Ransomware,Weak Passwords,Low,34467,4/15/2025,In Progress
+SB0008,Small,Hospitality,Ransomware,Unpatched Vulnerabilities,High,15534,7/9/2024,Not Mitigated
+SB0009,Small,Healthcare,Password Compromise,Lack of Employee Training,High,24854,2/3/2025,Mitigated
+SB0010,Micro,Finance,Ransomware,Weak Passwords,Low,43998,8/17/2025,Not Mitigated
+SB0011,Small,Education,Ransomware,Unauthorized Access,High,40065,6/9/2023,Mitigated
+SB0012,Small,Logistics,Password Compromise,Lack of Employee Training,Critical,46607,12/4/2023,In Progress
+SB0013,Small,Healthcare,Data Breach,Lack of Employee Training,Low,8812,12/22/2023,Mitigated
+SB0014,Small,Consulting,Phishing Attack,Weak Passwords,Medium,5557,6/1/2024,Not Mitigated
+SB0015,Micro,IT Services,Social Engineering,Unauthorized Access,Critical,3179,4/4/2025,Not Mitigated
+SB0016,Small,Healthcare,Malware Infection,Poor Network Security,Low,44798,2/23/2024,In Progress
+SB0017,Micro,Education,Insider Threat,Unauthorized Access,Medium,10065,4/19/2024,Mitigated
+SB0018,Micro,Real Estate,Malware Infection,Outdated Software,High,9275,5/28/2024,In Progress
+SB0019,Micro,IT Services,Malware Infection,Unpatched Vulnerabilities,Medium,48857,4/12/2024,In Progress
+SB0020,Small,Retail,DDoS Attack,Misconfigured Systems,Critical,36948,8/5/2025,Not Mitigated
+SB0021,Micro,Hospitality,Phishing Attack,Poor Network Security,High,21700,9/1/2023,Mitigated
+SB0022,Small,Retail,DDoS Attack,Lack of Employee Training,Low,40464,3/24/2023,Mitigated
+SB0023,Micro,Healthcare,Phishing Attack,Poor Network Security,High,43351,5/14/2025,Mitigated
+SB0024,Micro,Retail,Password Compromise,Unpatched Vulnerabilities,Low,28794,4/16/2023,Mitigated
+SB0025,Micro,Education,Password Compromise,Lack of Employee Training,Low,29783,10/23/2023,In Progress
+SB0026,Micro,Consulting,Social Engineering,Unpatched Vulnerabilities,Medium,17998,4/20/2025,In Progress
+SB0027,Micro,Logistics,Phishing Attack,Lack of Employee Training,Medium,14869,8/1/2023,Not Mitigated
+SB0028,Micro,Hospitality,Ransomware,Poor Network Security,Medium,45525,8/17/2024,In Progress
+SB0029,Micro,Retail,Data Breach,Lack of Employee Training,Critical,29152,10/21/2024,In Progress
+SB0030,Micro,Retail,Social Engineering,Lack of Employee Training,Critical,21954,6/27/2024,Not Mitigated
+SB0031,Small,Healthcare,Social Engineering,Outdated Software,Medium,32555,3/4/2024,Not Mitigated
+SB0032,Small,Logistics,Ransomware,Unauthorized Access,Critical,17654,8/31/2024,Not Mitigated
+SB0033,Micro,Finance,Data Breach,Unauthorized Access,High,46026,10/6/2024,In Progress
+SB0034,Micro,Retail,DDoS Attack,Misconfigured Systems,High,36236,5/5/2024,In Progress
+SB0035,Micro,Education,Data Breach,Misconfigured Systems,Critical,47976,1/9/2024,Not Mitigated
+SB0036,Small,Real Estate,DDoS Attack,Outdated Software,Critical,16042,10/14/2025,Not Mitigated
+SB0037,Micro,Hospitality,Password Compromise,Misconfigured Systems,High,26966,10/5/2024,Not Mitigated
+SB0038,Small,Retail,Malware Infection,Unpatched Vulnerabilities,Low,49407,7/7/2024,In Progress
+SB0039,Small,Education,Password Compromise,Poor Network Security,High,45314,7/20/2023,In Progress
+SB0040,Small,Education,Password Compromise,Weak Passwords,High,46095,7/11/2025,Mitigated
+SB0041,Small,Hospitality,Malware Infection,Unpatched Vulnerabilities,Critical,15270,2/2/2025,In Progress
+SB0042,Small,Finance,Data Breach,Weak Passwords,High,31908,1/15/2024,In Progress
+SB0043,Micro,Education,Social Engineering,Weak Passwords,Critical,16523,9/27/2025,In Progress
+SB0044,Micro,Real Estate,Data Breach,Outdated Software,Critical,48068,5/4/2023,Not Mitigated
+SB0045,Micro,Education,DDoS Attack,Unpatched Vulnerabilities,Medium,20991,12/25/2023,In Progress
+SB0046,Micro,Education,Ransomware,Outdated Software,High,11775,5/24/2024,Not Mitigated
+SB0047,Micro,Education,DDoS Attack,Lack of Employee Training,Low,13265,9/14/2023,Mitigated
+SB0048,Small,Consulting,Ransomware,Weak Passwords,Medium,20459,5/5/2025,Mitigated
+SB0049,Micro,Consulting,Password Compromise,Poor Network Security,Critical,17673,1/18/2025,Not Mitigated
+SB0050,Micro,Finance,Malware Infection,Misconfigured Systems,Critical,28056,4/17/2025,Not Mitigated
+SB0051,Small,Retail,Password Compromise,Poor Network Security,Low,7614,6/3/2023,Not Mitigated
+SB0052,Micro,Education,Phishing Attack,Misconfigured Systems,Critical,37020,8/28/2023,In Progress
+SB0053,Small,Logistics,Data Breach,Weak Passwords,High,8415,3/28/2024,Mitigated
+SB0054,Micro,Retail,Ransomware,Weak Passwords,Medium,24155,3/30/2025,Not Mitigated
+SB0055,Small,Finance,DDoS Attack,Weak Passwords,Critical,44884,9/30/2023,In Progress
+SB0056,Micro,Manufacturing,Malware Infection,Outdated Software,Critical,17964,7/15/2023,Mitigated
+SB0057,Micro,Retail,Ransomware,Unpatched Vulnerabilities,Low,38726,6/1/2024,In Progress
+SB0058,Small,Retail,DDoS Attack,Misconfigured Systems,High,38044,5/11/2023,Mitigated
+SB0059,Small,IT Services,Data Breach,Unpatched Vulnerabilities,Critical,38544,1/9/2024,In Progress
+SB0060,Small,Healthcare,Password Compromise,Outdated Software,Low,33252,6/10/2023,Mitigated
+SB0061,Small,IT Services,Data Breach,Outdated Software,Critical,4832,9/23/2023,Mitigated
+SB0062,Small,Real Estate,Insider Threat,Unauthorized Access,Low,26275,3/5/2024,In Progress
+SB0063,Small,Consulting,Phishing Attack,Poor Network Security,Low,15901,6/19/2024,Not Mitigated
+SB0064,Small,Consulting,Insider Threat,Poor Network Security,High,39213,8/10/2024,Mitigated
+SB0065,Small,Healthcare,Malware Infection,Lack of Employee Training,Critical,35148,3/24/2025,Not Mitigated
+SB0066,Micro,Hospitality,Ransomware,Outdated Software,High,43633,4/24/2024,In Progress
+SB0067,Micro,Hospitality,Malware Infection,Misconfigured Systems,Low,23918,6/6/2025,Not Mitigated
+SB0068,Small,Finance,Password Compromise,Unauthorized Access,Medium,47694,3/16/2023,Not Mitigated
+SB0069,Micro,Healthcare,DDoS Attack,Unauthorized Access,Critical,20540,3/17/2024,Not Mitigated
+SB0070,Micro,Retail,Data Breach,Unpatched Vulnerabilities,Medium,12580,8/7/2024,Not Mitigated
+SB0071,Micro,Hospitality,Insider Threat,Poor Network Security,Critical,39402,8/5/2025,Not Mitigated
+SB0072,Micro,Education,Social Engineering,Outdated Software,High,39578,10/26/2023,Mitigated
+SB0073,Small,Logistics,Insider Threat,Lack of Employee Training,High,25917,6/27/2024,Mitigated
+SB0074,Micro,Retail,Password Compromise,Outdated Software,High,23318,3/26/2024,Mitigated
+SB0075,Small,Real Estate,Insider Threat,Unpatched Vulnerabilities,High,11179,9/24/2025,In Progress
+SB0076,Micro,Education,Password Compromise,Weak Passwords,High,13251,12/14/2024,Not Mitigated
+SB0077,Micro,Education,Social Engineering,Outdated Software,Medium,46899,5/23/2023,Mitigated
+SB0078,Micro,Healthcare,Malware Infection,Unpatched Vulnerabilities,High,20493,6/22/2025,In Progress
+SB0079,Small,Finance,Data Breach,Weak Passwords,Low,21466,9/14/2025,Mitigated
+SB0080,Micro,Real Estate,Ransomware,Weak Passwords,Low,31206,2/7/2025,Mitigated
+SB0081,Small,Hospitality,DDoS Attack,Lack of Employee Training,Medium,46475,11/7/2024,Not Mitigated
+SB0082,Micro,Healthcare,Ransomware,Misconfigured Systems,Critical,20624,8/14/2023,In Progress
+SB0083,Small,Hospitality,Malware Infection,Poor Network Security,Low,27564,4/6/2025,Not Mitigated
+SB0084,Micro,Healthcare,DDoS Attack,Outdated Software,Critical,23412,3/22/2024,Not Mitigated
+SB0085,Small,Healthcare,Insider Threat,Weak Passwords,Medium,28990,9/23/2023,Mitigated
+SB0086,Small,Healthcare,Social Engineering,Outdated Software,Critical,36517,6/1/2023,Not Mitigated
+SB0087,Micro,Finance,Social Engineering,Misconfigured Systems,Critical,14156,11/14/2025,In Progress
+SB0088,Small,Healthcare,Phishing Attack,Poor Network Security,Critical,24064,1/15/2025,Not Mitigated
+SB0089,Micro,Manufacturing,Malware Infection,Misconfigured Systems,Critical,26711,1/19/2024,Not Mitigated
+SB0090,Micro,Logistics,Malware Infection,Poor Network Security,Medium,31106,9/11/2023,Not Mitigated
+SB0091,Micro,Hospitality,Data Breach,Unauthorized Access,Low,17589,6/11/2025,Mitigated
+SB0092,Micro,Retail,Ransomware,Poor Network Security,High,24736,6/19/2023,In Progress
+SB0093,Micro,IT Services,Malware Infection,Lack of Employee Training,Critical,21975,5/26/2025,Mitigated
+SB0094,Micro,Real Estate,Malware Infection,Misconfigured Systems,Low,37218,4/6/2024,Mitigated
+SB0095,Micro,Consulting,Insider Threat,Weak Passwords,Low,8214,8/1/2025,Mitigated
+SB0096,Micro,Finance,Insider Threat,Unauthorized Access,Medium,31581,4/2/2024,Mitigated
+SB0097,Micro,Retail,DDoS Attack,Lack of Employee Training,Low,21195,7/9/2025,Mitigated
+SB0098,Micro,Education,Password Compromise,Outdated Software,Medium,45582,6/30/2025,In Progress
+SB0099,Micro,Manufacturing,Password Compromise,Misconfigured Systems,Critical,28127,3/10/2025,Not Mitigated
+SB0100,Small,Consulting,Phishing Attack,Unpatched Vulnerabilities,Critical,6141,6/2/2025,Mitigated
+SB0101,Small,IT Services,Password Compromise,Unpatched Vulnerabilities,High,29884,4/25/2025,Mitigated
+SB0102,Micro,Retail,Data Breach,Weak Passwords,High,25885,4/15/2025,In Progress
+SB0103,Micro,Consulting,Phishing Attack,Poor Network Security,High,3708,8/21/2023,In Progress
+SB0104,Micro,Retail,DDoS Attack,Weak Passwords,Low,19375,9/12/2024,Not Mitigated
+SB0105,Micro,Manufacturing,Insider Threat,Unpatched Vulnerabilities,Critical,16088,6/8/2025,In Progress
+SB0106,Micro,IT Services,Password Compromise,Outdated Software,Medium,45602,9/27/2023,Not Mitigated
+SB0107,Micro,Education,Ransomware,Unauthorized Access,High,46046,4/6/2023,Mitigated
+SB0108,Micro,Healthcare,Insider Threat,Unauthorized Access,Medium,11014,5/16/2023,Mitigated
+SB0109,Micro,Hospitality,Social Engineering,Misconfigured Systems,Medium,4273,7/25/2024,Not Mitigated
+SB0110,Small,Education,Data Breach,Unauthorized Access,High,48135,1/9/2024,In Progress
+SB0111,Micro,Healthcare,Insider Threat,Misconfigured Systems,Critical,38306,6/14/2024,Not Mitigated
+SB0112,Small,Finance,Data Breach,Misconfigured Systems,High,31881,8/16/2023,In Progress
+SB0113,Micro,Logistics,Data Breach,Misconfigured Systems,Medium,32486,5/27/2024,Mitigated
+SB0114,Micro,Real Estate,Data Breach,Unpatched Vulnerabilities,High,13541,5/7/2023,In Progress
+SB0115,Small,Real Estate,DDoS Attack,Unpatched Vulnerabilities,Medium,9712,3/28/2024,Not Mitigated
+SB0116,Micro,Hospitality,Data Breach,Poor Network Security,Medium,10168,8/26/2024,Not Mitigated
+SB0117,Small,IT Services,Data Breach,Lack of Employee Training,High,4551,9/18/2023,Mitigated
+SB0118,Micro,Manufacturing,Social Engineering,Misconfigured Systems,Low,13297,3/7/2025,In Progress
+SB0119,Micro,IT Services,Ransomware,Misconfigured Systems,High,44733,4/30/2023,In Progress
+SB0120,Small,Manufacturing,Phishing Attack,Lack of Employee Training,Low,28128,8/25/2023,In Progress
+SB0121,Micro,IT Services,Malware Infection,Weak Passwords,Medium,3832,1/17/2025,Mitigated
+SB0122,Small,Logistics,Social Engineering,Misconfigured Systems,Medium,29483,2/15/2025,In Progress
+SB0123,Micro,Finance,Phishing Attack,Poor Network Security,Low,23063,2/7/2025,Not Mitigated
+SB0124,Small,Finance,Data Breach,Unauthorized Access,Medium,23963,3/14/2024,In Progress
+SB0125,Small,Healthcare,Ransomware,Unauthorized Access,Low,14422,6/30/2023,Mitigated
+SB0126,Micro,Consulting,Insider Threat,Outdated Software,Low,33920,3/13/2025,In Progress
+SB0127,Micro,Finance,Ransomware,Outdated Software,Medium,12156,1/6/2025,In Progress
+SB0128,Small,Finance,Social Engineering,Unauthorized Access,Critical,12108,10/30/2024,Not Mitigated
+SB0129,Micro,Education,Data Breach,Unauthorized Access,Low,32845,3/21/2025,In Progress
+SB0130,Micro,Education,Ransomware,Unpatched Vulnerabilities,High,3800,3/1/2023,Not Mitigated
+SB0131,Micro,Healthcare,Password Compromise,Poor Network Security,High,39078,4/23/2024,Not Mitigated
+SB0132,Small,Consulting,Ransomware,Lack of Employee Training,Medium,43712,12/2/2024,Mitigated
+SB0133,Small,Hospitality,Data Breach,Outdated Software,Critical,3610,1/18/2024,Not Mitigated
+SB0134,Small,Education,DDoS Attack,Unpatched Vulnerabilities,Medium,13067,4/15/2025,Not Mitigated
+SB0135,Small,Hospitality,Password Compromise,Unpatched Vulnerabilities,Critical,34872,12/14/2023,Mitigated
+SB0136,Small,Retail,Ransomware,Lack of Employee Training,Low,11728,11/6/2024,Not Mitigated
+SB0137,Small,Education,Malware Infection,Unpatched Vulnerabilities,Low,30566,10/11/2023,Mitigated
+SB0138,Small,Logistics,Malware Infection,Poor Network Security,Low,30783,6/27/2024,In Progress
+SB0139,Small,Consulting,Ransomware,Unauthorized Access,Low,21583,9/14/2024,Mitigated
+SB0140,Small,Healthcare,DDoS Attack,Misconfigured Systems,High,21238,10/8/2024,Not Mitigated
+SB0141,Micro,Retail,Insider Threat,Lack of Employee Training,High,8263,4/27/2024,Mitigated
+SB0142,Small,Consulting,Data Breach,Unauthorized Access,Medium,2914,7/20/2025,Not Mitigated
+SB0143,Micro,Logistics,Malware Infection,Unauthorized Access,Critical,24749,10/4/2025,In Progress
+SB0144,Micro,Consulting,Insider Threat,Weak Passwords,Low,20456,4/16/2023,Mitigated
+SB0145,Micro,Logistics,Ransomware,Lack of Employee Training,Low,26582,8/3/2023,In Progress
+SB0146,Small,Logistics,Social Engineering,Unpatched Vulnerabilities,Critical,1406,9/20/2023,Not Mitigated
+SB0147,Small,Hospitality,Insider Threat,Misconfigured Systems,Critical,14689,1/21/2024,Not Mitigated
+SB0148,Small,IT Services,Password Compromise,Lack of Employee Training,Medium,33934,3/28/2025,In Progress
+SB0149,Small,Retail,Phishing Attack,Unpatched Vulnerabilities,Critical,34276,7/21/2023,Mitigated
+SB0150,Micro,Consulting,Malware Infection,Unauthorized Access,Low,37432,11/23/2023,Mitigated
+SB0151,Small,Manufacturing,Ransomware,Misconfigured Systems,Low,20873,5/12/2024,Not Mitigated
+SB0152,Small,Retail,Social Engineering,Unpatched Vulnerabilities,Low,14050,4/16/2025,In Progress
+SB0153,Small,IT Services,Data Breach,Poor Network Security,Low,1680,2/10/2025,In Progress
+SB0154,Small,Retail,Social Engineering,Unpatched Vulnerabilities,Low,19908,4/5/2024,Mitigated
+SB0155,Small,Finance,DDoS Attack,Weak Passwords,Medium,19504,8/5/2023,Mitigated
+SB0156,Micro,Manufacturing,Password Compromise,Unauthorized Access,Low,22644,6/23/2025,Mitigated
+SB0157,Small,IT Services,Ransomware,Unpatched Vulnerabilities,Medium,38125,11/3/2024,In Progress
+SB0158,Micro,Hospitality,Data Breach,Outdated Software,Low,2363,1/22/2025,Mitigated
+SB0159,Small,Consulting,DDoS Attack,Outdated Software,High,43291,7/22/2025,Mitigated
+SB0160,Micro,Real Estate,DDoS Attack,Weak Passwords,High,36060,1/24/2025,Not Mitigated
+SB0161,Small,IT Services,Ransomware,Poor Network Security,High,2538,4/6/2025,Mitigated
+SB0162,Small,Healthcare,Password Compromise,Unauthorized Access,High,37176,8/26/2025,Mitigated
+SB0163,Micro,Consulting,Insider Threat,Lack of Employee Training,Medium,42520,11/6/2023,In Progress
+SB0164,Micro,IT Services,Insider Threat,Weak Passwords,Medium,26675,3/6/2024,In Progress
+SB0165,Micro,Finance,DDoS Attack,Poor Network Security,Critical,19287,11/4/2025,Not Mitigated
+SB0166,Small,Real Estate,Insider Threat,Lack of Employee Training,Low,1174,9/19/2025,Mitigated
+SB0167,Micro,Finance,Phishing Attack,Outdated Software,High,27732,10/4/2023,Not Mitigated
+SB0168,Small,Real Estate,DDoS Attack,Outdated Software,Medium,35998,8/13/2023,In Progress
+SB0169,Small,Healthcare,DDoS Attack,Lack of Employee Training,Low,38055,12/22/2024,Not Mitigated
+SB0170,Micro,Consulting,Data Breach,Weak Passwords,Low,13112,4/10/2023,In Progress
+SB0171,Micro,Hospitality,Insider Threat,Outdated Software,Medium,40874,7/23/2025,Not Mitigated
+SB0172,Small,Finance,Password Compromise,Unauthorized Access,High,10689,12/9/2024,Not Mitigated
+SB0173,Small,Finance,DDoS Attack,Misconfigured Systems,Critical,45814,9/9/2023,Mitigated
+SB0174,Micro,Logistics,Social Engineering,Unpatched Vulnerabilities,Low,20555,4/8/2023,Not Mitigated
+SB0175,Micro,Real Estate,Password Compromise,Lack of Employee Training,Critical,34919,3/10/2024,Mitigated
+SB0176,Micro,Education,Phishing Attack,Lack of Employee Training,High,8619,9/19/2025,Mitigated
+SB0177,Small,Consulting,Data Breach,Outdated Software,High,7033,9/28/2023,Mitigated
+SB0178,Small,Real Estate,Ransomware,Weak Passwords,Critical,42328,5/31/2023,Mitigated
+SB0179,Small,Logistics,Password Compromise,Unauthorized Access,High,5946,10/24/2025,Not Mitigated
+SB0180,Small,Retail,DDoS Attack,Weak Passwords,Low,25618,12/27/2023,In Progress
+SB0181,Small,Real Estate,Phishing Attack,Poor Network Security,Critical,35675,10/15/2025,In Progress
+SB0182,Small,Hospitality,Malware Infection,Poor Network Security,High,37258,9/22/2025,In Progress
+SB0183,Micro,Consulting,Phishing Attack,Misconfigured Systems,Critical,19919,10/9/2023,Not Mitigated
+SB0184,Small,Logistics,Phishing Attack,Outdated Software,Low,5173,10/29/2025,Mitigated
+SB0185,Small,Retail,Data Breach,Outdated Software,High,44833,7/1/2024,In Progress
+SB0186,Small,Manufacturing,Ransomware,Outdated Software,Low,27400,3/13/2024,Not Mitigated
+SB0187,Micro,Logistics,Malware Infection,Misconfigured Systems,High,5769,12/11/2023,Mitigated
+SB0188,Small,Manufacturing,Insider Threat,Poor Network Security,Medium,38564,2/14/2025,In Progress
+SB0189,Small,Consulting,Insider Threat,Weak Passwords,High,46814,4/14/2024,Mitigated
+SB0190,Micro,Finance,Password Compromise,Misconfigured Systems,Critical,15211,7/12/2023,In Progress
+SB0191,Small,Logistics,Phishing Attack,Misconfigured Systems,High,24255,2/6/2024,In Progress
+SB0192,Small,Healthcare,Social Engineering,Weak Passwords,Low,28962,3/14/2025,In Progress
+SB0193,Small,Manufacturing,Data Breach,Outdated Software,Low,20356,9/26/2025,Mitigated
+SB0194,Small,Hospitality,Social Engineering,Unauthorized Access,High,21306,5/7/2025,Not Mitigated
+SB0195,Small,Healthcare,Data Breach,Weak Passwords,Critical,5997,2/14/2024,Mitigated
+SB0196,Micro,IT Services,Insider Threat,Poor Network Security,Medium,18376,5/21/2023,In Progress
+SB0197,Micro,IT Services,Password Compromise,Lack of Employee Training,Critical,41880,4/16/2024,Mitigated
+SB0198,Micro,Retail,Password Compromise,Lack of Employee Training,Medium,39055,4/4/2023,Not Mitigated
+SB0199,Small,Finance,Password Compromise,Unpatched Vulnerabilities,Low,11578,10/18/2025,Mitigated
+SB0200,Small,Consulting,Malware Infection,Unpatched Vulnerabilities,Critical,19624,4/1/2024,Not Mitigated
+SB0201,Small,Logistics,Ransomware,Misconfigured Systems,Medium,40194,9/21/2023,Not Mitigated
+SB0202,Micro,Education,Malware Infection,Lack of Employee Training,High,45367,9/10/2023,Mitigated
+SB0203,Small,Hospitality,DDoS Attack,Unauthorized Access,Low,1389,10/11/2023,In Progress
+SB0204,Small,Manufacturing,DDoS Attack,Outdated Software,High,34767,11/11/2023,Not Mitigated
+SB0205,Micro,Consulting,Social Engineering,Poor Network Security,Low,46580,7/8/2025,Mitigated
+SB0206,Small,Healthcare,Ransomware,Unpatched Vulnerabilities,Critical,49367,3/25/2025,Not Mitigated
+SB0207,Micro,IT Services,Insider Threat,Unauthorized Access,Critical,2855,12/6/2024,In Progress
+SB0208,Micro,Hospitality,Ransomware,Poor Network Security,Low,41893,5/22/2025,Mitigated
+SB0209,Micro,Education,Data Breach,Poor Network Security,Low,14794,10/17/2024,Mitigated
+SB0210,Small,Logistics,DDoS Attack,Outdated Software,Low,36531,7/9/2025,Mitigated
+SB0211,Small,Retail,Phishing Attack,Misconfigured Systems,Critical,5986,9/26/2023,In Progress
+SB0212,Small,Education,Phishing Attack,Lack of Employee Training,Medium,33298,4/1/2024,Not Mitigated
+SB0213,Small,Hospitality,Insider Threat,Outdated Software,High,2481,4/19/2025,Mitigated
+SB0214,Small,Education,Data Breach,Unauthorized Access,High,4731,8/8/2025,Not Mitigated
+SB0215,Small,Hospitality,Social Engineering,Misconfigured Systems,Critical,17835,3/25/2025,Not Mitigated
+SB0216,Small,Hospitality,Malware Infection,Unauthorized Access,High,28798,3/17/2023,In Progress
+SB0217,Micro,Real Estate,Data Breach,Misconfigured Systems,Low,27113,12/9/2023,Mitigated
+SB0218,Small,Manufacturing,Phishing Attack,Unpatched Vulnerabilities,Medium,20477,11/17/2023,Not Mitigated
+SB0219,Micro,IT Services,Phishing Attack,Unauthorized Access,High,18266,12/8/2023,Mitigated
+SB0220,Small,Real Estate,Social Engineering,Outdated Software,Medium,21792,1/2/2025,Mitigated
+SB0221,Small,Logistics,DDoS Attack,Misconfigured Systems,Low,21452,7/6/2023,In Progress
+SB0222,Small,Real Estate,Data Breach,Misconfigured Systems,High,44526,7/18/2024,Mitigated
+SB0223,Micro,Finance,Data Breach,Poor Network Security,Critical,42334,5/14/2024,Mitigated
+SB0224,Micro,Finance,Phishing Attack,Poor Network Security,Medium,12889,1/5/2025,Not Mitigated
+SB0225,Micro,IT Services,Malware Infection,Weak Passwords,Low,25335,8/7/2024,In Progress
+SB0226,Micro,Education,Insider Threat,Unauthorized Access,Medium,12254,8/17/2024,Mitigated
+SB0227,Small,Manufacturing,Password Compromise,Poor Network Security,High,22074,1/30/2024,Not Mitigated
+SB0228,Micro,IT Services,Insider Threat,Weak Passwords,High,12442,4/4/2025,In Progress
+SB0229,Small,Hospitality,Data Breach,Unpatched Vulnerabilities,Critical,47289,7/12/2023,In Progress
+SB0230,Small,Healthcare,Insider Threat,Unpatched Vulnerabilities,Low,38327,9/3/2023,Not Mitigated
+SB0231,Micro,Manufacturing,Phishing Attack,Poor Network Security,Low,17199,7/7/2024,Not Mitigated
+SB0232,Micro,Manufacturing,Phishing Attack,Unauthorized Access,Critical,8291,2/18/2023,Not Mitigated
+SB0233,Micro,Hospitality,Social Engineering,Misconfigured Systems,Critical,41928,4/7/2025,Not Mitigated
+SB0234,Micro,Hospitality,Data Breach,Lack of Employee Training,Low,1112,4/5/2025,Not Mitigated
+SB0235,Micro,Retail,Social Engineering,Unauthorized Access,Medium,22515,6/20/2024,Mitigated
+SB0236,Micro,IT Services,Data Breach,Outdated Software,Medium,20581,5/20/2024,Mitigated
+SB0237,Micro,Hospitality,Password Compromise,Unpatched Vulnerabilities,Critical,49692,12/11/2023,In Progress
+SB0238,Micro,Finance,Password Compromise,Poor Network Security,Medium,27500,3/23/2024,Mitigated
+SB0239,Small,Logistics,DDoS Attack,Poor Network Security,Low,33026,6/8/2024,Mitigated
+SB0240,Micro,Healthcare,Data Breach,Misconfigured Systems,High,17523,4/24/2025,Mitigated
+SB0241,Micro,IT Services,Malware Infection,Outdated Software,High,2424,1/5/2024,Not Mitigated
+SB0242,Small,Consulting,Insider Threat,Misconfigured Systems,Medium,20552,7/10/2024,In Progress
+SB0243,Micro,Finance,Data Breach,Outdated Software,Critical,11808,11/14/2024,In Progress
+SB0244,Small,Education,Ransomware,Lack of Employee Training,Critical,39811,1/3/2025,In Progress
+SB0245,Small,Hospitality,DDoS Attack,Unpatched Vulnerabilities,Critical,7989,7/11/2025,In Progress
+SB0246,Micro,Consulting,Ransomware,Poor Network Security,Critical,24620,9/14/2025,Mitigated
+SB0247,Small,Hospitality,Phishing Attack,Poor Network Security,Critical,40029,11/9/2025,Mitigated
+SB0248,Small,Manufacturing,Password Compromise,Lack of Employee Training,Medium,1887,6/18/2023,Not Mitigated
+SB0249,Small,Finance,Insider Threat,Weak Passwords,High,32802,7/6/2023,In Progress
+SB0250,Small,Manufacturing,Data Breach,Unpatched Vulnerabilities,High,20488,10/2/2023,Mitigated
+SB0251,Micro,Retail,Ransomware,Misconfigured Systems,Medium,31013,2/18/2024,Mitigated
+SB0252,Small,Manufacturing,Insider Threat,Lack of Employee Training,Critical,17402,3/20/2023,Not Mitigated
+SB0253,Micro,Retail,Phishing Attack,Misconfigured Systems,Medium,22205,10/11/2024,Not Mitigated
+SB0254,Small,Retail,Password Compromise,Unauthorized Access,High,27049,4/3/2024,Not Mitigated
+SB0255,Small,Consulting,Malware Infection,Poor Network Security,Low,13253,9/20/2023,Mitigated
+SB0256,Small,Hospitality,DDoS Attack,Misconfigured Systems,Medium,19990,8/28/2025,Mitigated
+SB0257,Small,Education,Insider Threat,Outdated Software,Critical,8846,10/23/2023,Not Mitigated
+SB0258,Micro,Manufacturing,Insider Threat,Misconfigured Systems,High,26027,11/5/2023,In Progress
+SB0259,Micro,Finance,Malware Infection,Unauthorized Access,High,40200,2/16/2024,Not Mitigated
+SB0260,Small,Retail,Insider Threat,Unpatched Vulnerabilities,High,47220,5/8/2025,Not Mitigated
+SB0261,Small,Hospitality,Phishing Attack,Poor Network Security,High,47163,11/11/2024,Not Mitigated
+SB0262,Micro,Healthcare,Phishing Attack,Lack of Employee Training,Critical,4765,5/30/2024,Not Mitigated
+SB0263,Small,IT Services,Malware Infection,Unauthorized Access,Low,16950,6/29/2025,Mitigated
+SB0264,Small,Consulting,DDoS Attack,Poor Network Security,High,46270,2/25/2024,In Progress
+SB0265,Small,Education,Data Breach,Misconfigured Systems,Medium,10741,8/2/2025,Not Mitigated
+SB0266,Micro,Real Estate,Ransomware,Unpatched Vulnerabilities,Low,23742,1/6/2024,In Progress
+SB0267,Micro,Consulting,Data Breach,Weak Passwords,High,25703,9/21/2024,In Progress
+SB0268,Micro,Healthcare,Insider Threat,Unpatched Vulnerabilities,Low,39709,10/22/2025,In Progress
+SB0269,Small,IT Services,Ransomware,Weak Passwords,Medium,38623,2/14/2025,Not Mitigated
+SB0270,Small,Healthcare,Social Engineering,Outdated Software,High,23931,3/27/2024,Mitigated
+SB0271,Micro,Manufacturing,Malware Infection,Unpatched Vulnerabilities,Medium,24580,8/10/2025,Not Mitigated
+SB0272,Micro,Retail,Malware Infection,Poor Network Security,Critical,16166,6/4/2024,In Progress
+SB0273,Micro,Education,DDoS Attack,Weak Passwords,High,30240,8/17/2023,In Progress
+SB0274,Micro,Logistics,Ransomware,Lack of Employee Training,High,26991,9/28/2023,Mitigated
+SB0275,Small,Retail,Phishing Attack,Poor Network Security,High,39556,12/4/2024,Not Mitigated
+SB0276,Micro,Logistics,Ransomware,Lack of Employee Training,High,33969,1/11/2024,In Progress
+SB0277,Small,IT Services,Insider Threat,Unpatched Vulnerabilities,Critical,11561,9/5/2025,Mitigated
+SB0278,Micro,Hospitality,Phishing Attack,Lack of Employee Training,High,17901,7/23/2023,In Progress
+SB0279,Small,Real Estate,Password Compromise,Weak Passwords,Low,41505,9/6/2025,Mitigated
+SB0280,Micro,Finance,Password Compromise,Poor Network Security,High,31020,6/6/2023,Mitigated
+SB0281,Micro,Retail,Social Engineering,Misconfigured Systems,Critical,26917,5/14/2024,Not Mitigated
+SB0282,Micro,Education,Password Compromise,Unauthorized Access,High,2988,3/13/2023,In Progress
+SB0283,Micro,Healthcare,Malware Infection,Weak Passwords,Low,49209,4/1/2024,Not Mitigated
+SB0284,Small,Education,Ransomware,Weak Passwords,Critical,45505,9/19/2024,In Progress
+SB0285,Micro,IT Services,Password Compromise,Misconfigured Systems,Critical,15256,4/10/2024,Not Mitigated
+SB0286,Small,Logistics,Data Breach,Poor Network Security,Low,23192,1/4/2024,In Progress
+SB0287,Small,Healthcare,DDoS Attack,Poor Network Security,Low,29230,1/23/2025,Not Mitigated
+SB0288,Small,Finance,Data Breach,Unpatched Vulnerabilities,Low,40930,11/28/2023,Mitigated
+SB0289,Small,Finance,Password Compromise,Lack of Employee Training,Low,46833,4/7/2023,In Progress
+SB0290,Micro,Retail,Social Engineering,Unpatched Vulnerabilities,Low,23625,3/29/2024,In Progress
+SB0291,Small,IT Services,DDoS Attack,Misconfigured Systems,Critical,33088,9/7/2024,Mitigated
+SB0292,Small,Hospitality,Insider Threat,Unpatched Vulnerabilities,Critical,15114,9/5/2024,Not Mitigated
+SB0293,Small,IT Services,Data Breach,Misconfigured Systems,High,42167,9/28/2024,In Progress
+SB0294,Micro,Logistics,Social Engineering,Poor Network Security,High,39401,7/4/2025,In Progress
+SB0295,Micro,Education,Ransomware,Lack of Employee Training,Medium,6755,7/11/2024,Not Mitigated
+SB0296,Micro,Finance,Ransomware,Unpatched Vulnerabilities,High,11825,10/13/2025,Mitigated
+SB0297,Micro,Education,Data Breach,Weak Passwords,High,23693,10/30/2024,Not Mitigated
+SB0298,Small,Education,Password Compromise,Outdated Software,Low,5117,8/28/2024,Not Mitigated
+SB0299,Small,Education,Social Engineering,Unauthorized Access,Low,25729,8/18/2023,Not Mitigated
+SB0300,Micro,Finance,Ransomware,Weak Passwords,High,33182,3/7/2024,In Progress
+SB0301,Small,Consulting,Insider Threat,Poor Network Security,Medium,29890,7/30/2024,Mitigated
+SB0302,Small,Manufacturing,Phishing Attack,Unauthorized Access,Low,30340,9/16/2023,Mitigated
+SB0303,Small,Logistics,Password Compromise,Outdated Software,High,2518,3/25/2023,Not Mitigated
+SB0304,Micro,Consulting,Social Engineering,Outdated Software,High,31949,7/1/2023,In Progress
+SB0305,Micro,Logistics,Insider Threat,Lack of Employee Training,Critical,23547,1/6/2025,Not Mitigated
+SB0306,Small,Healthcare,Social Engineering,Unauthorized Access,Medium,17346,10/22/2024,In Progress
+SB0307,Micro,IT Services,DDoS Attack,Lack of Employee Training,Critical,3600,11/18/2023,In Progress
+SB0308,Micro,IT Services,Insider Threat,Weak Passwords,Medium,47005,10/16/2023,In Progress
+SB0309,Micro,Real Estate,Password Compromise,Misconfigured Systems,Low,30267,5/19/2023,In Progress
+SB0310,Micro,IT Services,DDoS Attack,Misconfigured Systems,Medium,37322,7/28/2025,Mitigated
+SB0311,Micro,Finance,Password Compromise,Misconfigured Systems,High,27990,8/30/2024,In Progress
+SB0312,Small,Hospitality,Ransomware,Unauthorized Access,High,17193,6/12/2025,In Progress
+SB0313,Micro,Retail,Phishing Attack,Misconfigured Systems,Medium,31109,8/1/2023,Not Mitigated
+SB0314,Small,Real Estate,Password Compromise,Weak Passwords,Medium,20233,4/30/2023,Not Mitigated
+SB0315,Small,Retail,Password Compromise,Lack of Employee Training,Medium,49021,9/25/2023,Mitigated
+SB0316,Micro,Logistics,Ransomware,Unauthorized Access,Critical,17194,6/25/2023,Not Mitigated
+SB0317,Small,Retail,Malware Infection,Lack of Employee Training,Medium,35510,11/5/2025,In Progress
+SB0318,Small,Retail,Ransomware,Unauthorized Access,Low,2306,7/24/2024,Not Mitigated
+SB0319,Small,Real Estate,DDoS Attack,Lack of Employee Training,Critical,4849,6/23/2025,Mitigated
+SB0320,Micro,Healthcare,Ransomware,Outdated Software,Critical,13360,1/3/2025,Not Mitigated
+SB0321,Micro,Education,Ransomware,Lack of Employee Training,Medium,46536,1/28/2024,Not Mitigated
+SB0322,Small,IT Services,Phishing Attack,Misconfigured Systems,Low,30231,11/5/2025,Mitigated
+SB0323,Micro,IT Services,Ransomware,Outdated Software,Critical,46800,12/3/2024,Mitigated
+SB0324,Micro,Finance,Social Engineering,Lack of Employee Training,High,37963,10/18/2025,In Progress
+SB0325,Micro,Real Estate,Password Compromise,Unauthorized Access,Critical,19689,11/29/2023,Not Mitigated
+SB0326,Micro,Finance,Social Engineering,Unauthorized Access,Medium,30084,11/26/2024,In Progress
+SB0327,Small,Hospitality,Phishing Attack,Unauthorized Access,Low,41387,4/14/2025,Not Mitigated
+SB0328,Small,Hospitality,Data Breach,Poor Network Security,Medium,10280,4/1/2024,Not Mitigated
+SB0329,Micro,Finance,Malware Infection,Weak Passwords,High,3642,2/21/2024,In Progress
+SB0330,Micro,Real Estate,Social Engineering,Unauthorized Access,High,43137,10/29/2023,Not Mitigated
+SB0331,Small,Finance,Phishing Attack,Outdated Software,High,15296,1/31/2025,Not Mitigated
+SB0332,Small,IT Services,DDoS Attack,Unauthorized Access,Medium,16438,5/17/2023,Not Mitigated
+SB0333,Micro,Consulting,Data Breach,Poor Network Security,Critical,49442,4/14/2025,Mitigated
+SB0334,Small,Manufacturing,Phishing Attack,Misconfigured Systems,Medium,38525,4/28/2024,In Progress
+SB0335,Micro,Retail,Phishing Attack,Outdated Software,Low,3994,5/13/2024,Mitigated
+SB0336,Micro,Manufacturing,Malware Infection,Poor Network Security,Critical,48994,10/30/2024,In Progress
+SB0337,Small,Real Estate,Password Compromise,Misconfigured Systems,High,35039,8/1/2024,In Progress
+SB0338,Small,Manufacturing,Social Engineering,Unpatched Vulnerabilities,Medium,2813,9/7/2024,Not Mitigated
+SB0339,Micro,Hospitality,DDoS Attack,Unpatched Vulnerabilities,High,28491,7/28/2023,In Progress
+SB0340,Micro,Logistics,Insider Threat,Outdated Software,High,19845,3/31/2025,Mitigated
+SB0341,Small,Retail,Social Engineering,Lack of Employee Training,Low,42243,3/28/2024,Mitigated
+SB0342,Micro,Education,Insider Threat,Weak Passwords,Critical,38164,9/19/2024,Mitigated
+SB0343,Small,Real Estate,Phishing Attack,Weak Passwords,Low,43051,8/29/2025,In Progress
+SB0344,Micro,Retail,Ransomware,Poor Network Security,Low,14318,8/25/2025,Mitigated
+SB0345,Small,Manufacturing,DDoS Attack,Misconfigured Systems,Low,18200,1/21/2024,In Progress
+SB0346,Small,Hospitality,Data Breach,Weak Passwords,High,1082,4/3/2025,Mitigated
+SB0347,Small,Healthcare,Ransomware,Misconfigured Systems,Low,2920,7/20/2024,Mitigated
+SB0348,Micro,Consulting,Ransomware,Misconfigured Systems,Low,41585,2/18/2025,In Progress
+SB0349,Micro,Education,Social Engineering,Poor Network Security,Critical,12683,9/16/2024,Mitigated
+SB0350,Small,Consulting,DDoS Attack,Poor Network Security,Critical,12336,8/12/2025,Not Mitigated
+SB0351,Micro,Retail,Password Compromise,Poor Network Security,Low,16596,5/19/2024,In Progress
+SB0352,Small,Hospitality,Phishing Attack,Weak Passwords,Critical,3093,10/7/2023,In Progress
+SB0353,Small,Hospitality,Phishing Attack,Unpatched Vulnerabilities,Critical,13905,8/29/2024,In Progress
+SB0354,Micro,Manufacturing,Phishing Attack,Poor Network Security,Low,25351,6/21/2025,Not Mitigated
+SB0355,Micro,IT Services,Phishing Attack,Weak Passwords,High,31981,2/18/2023,In Progress
+SB0356,Small,Manufacturing,Social Engineering,Poor Network Security,Low,9367,7/3/2023,Mitigated
+SB0357,Micro,IT Services,Insider Threat,Unauthorized Access,Critical,6285,2/20/2025,Mitigated
+SB0358,Micro,IT Services,Phishing Attack,Misconfigured Systems,High,44664,3/8/2023,Mitigated
+SB0359,Small,Education,Insider Threat,Poor Network Security,Medium,38705,5/22/2025,In Progress
+SB0360,Small,Manufacturing,Insider Threat,Outdated Software,High,17753,9/16/2024,Mitigated
+SB0361,Micro,Healthcare,Password Compromise,Misconfigured Systems,Critical,19485,10/4/2023,In Progress
+SB0362,Small,Finance,Phishing Attack,Misconfigured Systems,High,13977,7/19/2023,Mitigated
+SB0363,Small,Finance,Malware Infection,Poor Network Security,Low,20874,11/3/2025,Not Mitigated
+SB0364,Micro,Manufacturing,Data Breach,Unpatched Vulnerabilities,Medium,8674,4/8/2025,Not Mitigated
+SB0365,Small,Manufacturing,Ransomware,Lack of Employee Training,Medium,30038,5/25/2023,Not Mitigated
+SB0366,Small,Consulting,Insider Threat,Unpatched Vulnerabilities,Medium,30315,5/4/2025,Not Mitigated
+SB0367,Micro,Education,DDoS Attack,Poor Network Security,Critical,4676,10/10/2024,In Progress
+SB0368,Micro,Manufacturing,DDoS Attack,Misconfigured Systems,Critical,3426,10/31/2024,Mitigated
+SB0369,Small,Consulting,Data Breach,Outdated Software,Medium,25473,9/28/2025,Not Mitigated
+SB0370,Small,IT Services,DDoS Attack,Misconfigured Systems,High,3962,4/11/2025,In Progress
+SB0371,Micro,Hospitality,Malware Infection,Unpatched Vulnerabilities,Medium,30943,10/11/2025,Not Mitigated
+SB0372,Micro,Hospitality,DDoS Attack,Outdated Software,High,1859,7/18/2025,Not Mitigated
+SB0373,Micro,IT Services,Ransomware,Weak Passwords,High,45816,8/11/2025,In Progress
+SB0374,Micro,Real Estate,Ransomware,Unauthorized Access,Critical,5138,3/6/2024,In Progress
+SB0375,Small,Consulting,Insider Threat,Misconfigured Systems,High,36192,8/21/2023,Mitigated
+SB0376,Micro,Consulting,Phishing Attack,Poor Network Security,Medium,26640,4/28/2023,Mitigated
+SB0377,Micro,IT Services,Password Compromise,Weak Passwords,Critical,11409,10/18/2024,Not Mitigated
+SB0378,Small,Healthcare,Malware Infection,Unauthorized Access,Low,5017,8/13/2025,Not Mitigated
+SB0379,Micro,Logistics,Insider Threat,Poor Network Security,Low,11451,11/4/2025,Mitigated
+SB0380,Small,Retail,Malware Infection,Lack of Employee Training,Critical,29327,10/8/2024,Mitigated
+SB0381,Micro,IT Services,Phishing Attack,Poor Network Security,Medium,11278,10/28/2025,In Progress
+SB0382,Micro,Manufacturing,Social Engineering,Outdated Software,Low,25944,3/5/2023,Mitigated
+SB0383,Micro,Manufacturing,DDoS Attack,Outdated Software,Low,44764,9/3/2025,Mitigated
+SB0384,Small,Education,DDoS Attack,Lack of Employee Training,High,2134,8/18/2025,Not Mitigated
+SB0385,Small,IT Services,Password Compromise,Weak Passwords,High,31131,9/20/2023,Mitigated
+SB0386,Micro,Education,Phishing Attack,Unauthorized Access,Medium,38887,8/29/2024,Not Mitigated
+SB0387,Small,IT Services,Insider Threat,Poor Network Security,Critical,39462,5/7/2025,Mitigated
+SB0388,Small,Consulting,Password Compromise,Outdated Software,Medium,23520,3/30/2025,In Progress
+SB0389,Small,Retail,Phishing Attack,Weak Passwords,Critical,22869,9/21/2025,Mitigated
+SB0390,Small,Consulting,Data Breach,Lack of Employee Training,Low,37932,5/18/2025,Mitigated
+SB0391,Small,Logistics,Ransomware,Unpatched Vulnerabilities,High,6039,10/4/2024,Mitigated
+SB0392,Small,Hospitality,Password Compromise,Misconfigured Systems,Medium,22281,5/21/2025,Not Mitigated
+SB0393,Micro,Finance,Password Compromise,Unpatched Vulnerabilities,Medium,48399,10/17/2025,In Progress
+SB0394,Micro,IT Services,Insider Threat,Unpatched Vulnerabilities,Critical,11442,9/21/2024,Mitigated
+SB0395,Small,Logistics,Malware Infection,Outdated Software,Critical,9252,10/7/2023,Not Mitigated
+SB0396,Micro,Hospitality,Data Breach,Lack of Employee Training,Medium,28586,9/27/2023,In Progress
+SB0397,Micro,Real Estate,Insider Threat,Poor Network Security,Critical,18568,11/3/2023,Not Mitigated
+SB0398,Micro,Retail,Phishing Attack,Unpatched Vulnerabilities,Medium,21810,4/27/2025,Not Mitigated
+SB0399,Micro,Education,Phishing Attack,Unpatched Vulnerabilities,Medium,2551,12/8/2024,In Progress
+SB0400,Small,Education,Phishing Attack,Unauthorized Access,Medium,13625,6/11/2025,Mitigated
+SB0401,Micro,Consulting,Social Engineering,Outdated Software,Low,35397,10/20/2024,Not Mitigated
+SB0402,Micro,Manufacturing,Phishing Attack,Outdated Software,Critical,27249,11/7/2025,Not Mitigated
+SB0403,Small,Hospitality,Malware Infection,Poor Network Security,High,2361,1/11/2025,Mitigated
+SB0404,Small,Real Estate,Data Breach,Misconfigured Systems,High,27149,4/25/2025,Mitigated
+SB0405,Micro,Logistics,DDoS Attack,Weak Passwords,Critical,5370,6/11/2024,In Progress
+SB0406,Micro,Retail,Ransomware,Unauthorized Access,Medium,6283,7/1/2024,In Progress
+SB0407,Micro,Hospitality,Malware Infection,Outdated Software,High,8610,12/2/2023,In Progress
+SB0408,Micro,Real Estate,Malware Infection,Unauthorized Access,High,44326,10/2/2025,Mitigated
+SB0409,Micro,Finance,Social Engineering,Outdated Software,Critical,15924,5/18/2025,Not Mitigated
+SB0410,Micro,IT Services,DDoS Attack,Unauthorized Access,High,48607,10/21/2025,Not Mitigated
+SB0411,Small,Education,DDoS Attack,Lack of Employee Training,Medium,45717,9/4/2025,In Progress
+SB0412,Micro,Logistics,Ransomware,Unpatched Vulnerabilities,Critical,11626,9/29/2023,Mitigated
+SB0413,Micro,Education,Ransomware,Outdated Software,Medium,35761,9/13/2025,Not Mitigated
+SB0414,Small,Logistics,DDoS Attack,Unauthorized Access,High,1869,2/24/2024,In Progress
+SB0415,Small,Consulting,Phishing Attack,Weak Passwords,High,32552,12/29/2024,Not Mitigated
+SB0416,Small,Manufacturing,Malware Infection,Lack of Employee Training,Medium,2014,5/22/2024,Not Mitigated
+SB0417,Small,Logistics,Insider Threat,Lack of Employee Training,Low,11103,8/4/2024,Mitigated
+SB0418,Micro,Education,Ransomware,Weak Passwords,High,17986,11/18/2023,Mitigated
+SB0419,Micro,Consulting,Social Engineering,Unauthorized Access,Low,45781,9/28/2025,Not Mitigated
+SB0420,Micro,Logistics,Social Engineering,Poor Network Security,High,31471,9/1/2025,In Progress
+SB0421,Micro,Finance,Ransomware,Weak Passwords,Low,34458,7/30/2023,Mitigated
+SB0422,Micro,Manufacturing,DDoS Attack,Unauthorized Access,Low,26069,6/14/2023,Not Mitigated
+SB0423,Micro,Logistics,Data Breach,Weak Passwords,Low,17873,7/5/2025,Mitigated
+SB0424,Small,Consulting,Insider Threat,Weak Passwords,Medium,24248,4/26/2023,Mitigated
+SB0425,Micro,Hospitality,Insider Threat,Outdated Software,Low,24624,6/20/2025,Mitigated
+SB0426,Small,Healthcare,Ransomware,Unauthorized Access,Low,44516,7/15/2024,Not Mitigated
+SB0427,Small,Real Estate,Phishing Attack,Poor Network Security,Low,30061,2/20/2023,In Progress
+SB0428,Micro,Healthcare,Data Breach,Unpatched Vulnerabilities,High,25170,10/29/2024,In Progress
+SB0429,Small,Healthcare,Insider Threat,Outdated Software,Low,9024,4/16/2025,In Progress
+SB0430,Micro,Retail,Ransomware,Weak Passwords,High,17678,6/3/2024,Mitigated
+SB0431,Small,Finance,Social Engineering,Unpatched Vulnerabilities,Low,39256,3/9/2024,Not Mitigated
+SB0432,Micro,Hospitality,Insider Threat,Misconfigured Systems,Low,21411,8/16/2023,Mitigated
+SB0433,Small,IT Services,Password Compromise,Unpatched Vulnerabilities,Medium,44803,5/10/2023,In Progress
+SB0434,Micro,Logistics,Data Breach,Weak Passwords,High,20296,10/20/2023,In Progress
+SB0435,Micro,Real Estate,Data Breach,Weak Passwords,Low,27293,5/26/2023,Not Mitigated
+SB0436,Micro,Manufacturing,Password Compromise,Unauthorized Access,High,28172,7/7/2024,Mitigated
+SB0437,Micro,Hospitality,Malware Infection,Unauthorized Access,High,22128,1/27/2025,In Progress
+SB0438,Micro,Education,Social Engineering,Outdated Software,Critical,19257,2/6/2025,Not Mitigated
+SB0439,Small,IT Services,Password Compromise,Poor Network Security,Medium,13855,4/27/2024,Mitigated
+SB0440,Small,Retail,DDoS Attack,Outdated Software,Medium,20642,10/7/2023,Mitigated
+SB0441,Small,Retail,DDoS Attack,Lack of Employee Training,Medium,36585,10/18/2023,In Progress
+SB0442,Micro,Hospitality,Ransomware,Weak Passwords,Critical,21025,3/19/2023,In Progress
+SB0443,Small,Consulting,Data Breach,Unpatched Vulnerabilities,Critical,5458,12/4/2024,Mitigated
+SB0444,Micro,Healthcare,Malware Infection,Misconfigured Systems,Medium,6307,9/6/2025,Mitigated
+SB0445,Micro,Education,Malware Infection,Weak Passwords,Critical,42701,8/31/2025,In Progress
+SB0446,Small,Retail,Insider Threat,Weak Passwords,Critical,19425,9/27/2023,Mitigated
+SB0447,Small,Real Estate,Insider Threat,Outdated Software,Critical,44427,3/14/2024,In Progress
+SB0448,Micro,Retail,Password Compromise,Misconfigured Systems,Medium,29273,2/27/2025,Mitigated
+SB0449,Small,Manufacturing,Malware Infection,Misconfigured Systems,Medium,39506,4/12/2025,In Progress
+SB0450,Micro,Logistics,Password Compromise,Misconfigured Systems,Medium,6668,6/24/2025,Not Mitigated
+SB0451,Micro,Retail,Social Engineering,Outdated Software,Critical,26934,7/6/2023,In Progress
+SB0452,Micro,Manufacturing,Password Compromise,Weak Passwords,Medium,48195,9/3/2025,In Progress
+SB0453,Micro,Hospitality,Insider Threat,Outdated Software,Critical,8697,10/11/2024,Not Mitigated
+SB0454,Micro,Hospitality,Data Breach,Unauthorized Access,Low,25417,8/14/2025,Mitigated
+SB0455,Small,IT Services,Password Compromise,Unauthorized Access,Critical,17446,12/23/2023,Not Mitigated
+SB0456,Small,Retail,Phishing Attack,Outdated Software,High,41597,10/9/2023,In Progress
+SB0457,Micro,Real Estate,Data Breach,Misconfigured Systems,Medium,11751,3/4/2023,Mitigated
+SB0458,Micro,Retail,Malware Infection,Weak Passwords,Medium,47218,6/5/2024,Not Mitigated
+SB0459,Small,Real Estate,Malware Infection,Outdated Software,High,8352,5/31/2024,Mitigated
+SB0460,Small,Finance,Password Compromise,Outdated Software,Critical,14516,11/6/2025,Mitigated
+SB0461,Micro,IT Services,Data Breach,Outdated Software,Low,24299,9/7/2023,Not Mitigated
+SB0462,Small,Finance,Insider Threat,Lack of Employee Training,High,32957,5/4/2024,Mitigated
+SB0463,Micro,Retail,Insider Threat,Unauthorized Access,High,29927,10/13/2023,Not Mitigated
+SB0464,Small,IT Services,DDoS Attack,Unpatched Vulnerabilities,Critical,42094,10/19/2024,In Progress
+SB0465,Micro,Finance,Malware Infection,Misconfigured Systems,Medium,37412,3/18/2025,Mitigated
+SB0466,Small,Healthcare,Ransomware,Poor Network Security,Critical,30493,12/22/2023,In Progress
+SB0467,Micro,Retail,DDoS Attack,Unpatched Vulnerabilities,High,27711,12/13/2024,In Progress
+SB0468,Small,Finance,Insider Threat,Misconfigured Systems,High,9003,7/22/2025,Mitigated
+SB0469,Small,Healthcare,Data Breach,Poor Network Security,Medium,32707,10/19/2024,Not Mitigated
+SB0470,Micro,Healthcare,Social Engineering,Lack of Employee Training,Medium,4278,12/24/2024,Mitigated
+SB0471,Small,Hospitality,Insider Threat,Outdated Software,Medium,8296,11/8/2024,In Progress
+SB0472,Micro,Retail,Data Breach,Lack of Employee Training,Critical,26398,7/21/2024,In Progress
+SB0473,Small,Healthcare,DDoS Attack,Lack of Employee Training,Medium,36842,5/2/2025,Not Mitigated
+SB0474,Micro,Hospitality,Malware Infection,Unpatched Vulnerabilities,High,14261,11/10/2024,Mitigated
+SB0475,Small,Finance,Insider Threat,Weak Passwords,High,12173,4/8/2023,In Progress
+SB0476,Micro,Manufacturing,Password Compromise,Unpatched Vulnerabilities,Low,31449,6/9/2023,In Progress
+SB0477,Small,Retail,Data Breach,Unauthorized Access,Critical,42080,9/14/2023,In Progress
+SB0478,Micro,IT Services,Malware Infection,Poor Network Security,Low,2637,4/9/2023,Not Mitigated
+SB0479,Small,Real Estate,Social Engineering,Outdated Software,High,32781,10/12/2024,In Progress
+SB0480,Micro,Real Estate,Social Engineering,Unpatched Vulnerabilities,Low,14652,6/21/2023,In Progress
+SB0481,Micro,Finance,Ransomware,Poor Network Security,High,6103,5/2/2025,Mitigated
+SB0482,Micro,Consulting,Data Breach,Misconfigured Systems,Low,26500,7/6/2024,Mitigated
+SB0483,Small,Consulting,DDoS Attack,Poor Network Security,Medium,35800,3/14/2025,In Progress
+SB0484,Micro,Finance,Ransomware,Misconfigured Systems,Low,36529,6/26/2024,In Progress
+SB0485,Small,Healthcare,Ransomware,Unpatched Vulnerabilities,Medium,48963,6/14/2024,Mitigated
+SB0486,Micro,Retail,Phishing Attack,Unauthorized Access,Medium,19452,6/1/2025,Not Mitigated
+SB0487,Small,Real Estate,Insider Threat,Unpatched Vulnerabilities,Critical,32174,7/25/2023,Not Mitigated
+SB0488,Micro,Real Estate,Data Breach,Misconfigured Systems,Medium,36436,5/15/2024,Not Mitigated
+SB0489,Small,Healthcare,Ransomware,Poor Network Security,Medium,48406,4/19/2025,Not Mitigated
+SB0490,Small,Real Estate,Phishing Attack,Poor Network Security,Low,16954,3/10/2024,Not Mitigated
+SB0491,Micro,IT Services,DDoS Attack,Misconfigured Systems,High,18186,9/24/2023,Not Mitigated
+SB0492,Small,Retail,Malware Infection,Lack of Employee Training,Critical,13356,7/20/2024,Not Mitigated
+SB0493,Small,Logistics,Password Compromise,Unauthorized Access,Medium,33963,4/2/2023,Not Mitigated
+SB0494,Micro,Real Estate,Password Compromise,Weak Passwords,Critical,3187,9/4/2025,Mitigated
+SB0495,Small,Finance,Data Breach,Outdated Software,Low,12707,3/9/2024,Not Mitigated
+SB0496,Small,IT Services,Ransomware,Poor Network Security,Medium,36098,11/3/2023,Not Mitigated
+SB0497,Small,Real Estate,Password Compromise,Outdated Software,Low,27935,4/15/2024,Not Mitigated
+SB0498,Micro,IT Services,Insider Threat,Weak Passwords,Critical,22225,1/12/2024,In Progress
+SB0499,Small,Hospitality,Password Compromise,Unpatched Vulnerabilities,Low,4606,12/7/2024,Mitigated
+SB0500,Micro,Logistics,Password Compromise,Outdated Software,Critical,33828,12/18/2023,Mitigated
+SB0501,Small,Education,Password Compromise,Weak Passwords,Low,27489,4/10/2023,Mitigated
+SB0502,Small,Finance,Social Engineering,Misconfigured Systems,Critical,15387,6/12/2025,Not Mitigated
+SB0503,Small,Finance,Phishing Attack,Lack of Employee Training,High,4927,5/10/2023,Not Mitigated
+SB0504,Micro,Retail,Ransomware,Poor Network Security,Low,7296,4/11/2024,In Progress
+SB0505,Small,IT Services,Insider Threat,Weak Passwords,Low,31444,2/15/2025,Mitigated
+SB0506,Small,Healthcare,Ransomware,Outdated Software,High,47390,9/15/2024,Not Mitigated
+SB0507,Micro,Finance,Social Engineering,Poor Network Security,High,47893,8/8/2023,Mitigated
+SB0508,Small,IT Services,Data Breach,Lack of Employee Training,Low,3591,7/25/2023,In Progress
+SB0509,Micro,IT Services,Data Breach,Misconfigured Systems,High,45895,11/5/2023,In Progress
+SB0510,Micro,Manufacturing,Data Breach,Unpatched Vulnerabilities,Medium,49516,5/22/2024,In Progress
+SB0511,Small,Manufacturing,DDoS Attack,Poor Network Security,Critical,27147,7/18/2025,Mitigated
+SB0512,Micro,Education,Password Compromise,Unpatched Vulnerabilities,Critical,39889,2/22/2024,Not Mitigated
+SB0513,Small,Hospitality,DDoS Attack,Weak Passwords,Critical,2200,9/18/2023,Not Mitigated
+SB0514,Micro,Education,Phishing Attack,Lack of Employee Training,Medium,16721,6/30/2023,In Progress
+SB0515,Micro,Real Estate,Data Breach,Outdated Software,High,20238,6/12/2024,Not Mitigated
+SB0516,Small,Healthcare,Social Engineering,Lack of Employee Training,High,12087,3/2/2023,In Progress
+SB0517,Micro,Real Estate,Insider Threat,Lack of Employee Training,Low,31816,3/27/2023,Mitigated
+SB0518,Micro,Consulting,Ransomware,Unauthorized Access,High,24408,5/31/2024,In Progress
+SB0519,Micro,Real Estate,Password Compromise,Lack of Employee Training,Low,40740,1/5/2024,Mitigated
+SB0520,Micro,Retail,Malware Infection,Lack of Employee Training,Medium,1136,8/23/2025,In Progress
+SB0521,Micro,Real Estate,Insider Threat,Poor Network Security,Critical,18413,7/28/2024,Not Mitigated
+SB0522,Small,Education,Password Compromise,Outdated Software,Critical,49114,5/12/2024,Not Mitigated
+SB0523,Micro,Finance,DDoS Attack,Poor Network Security,Critical,19978,10/27/2025,In Progress
+SB0524,Small,Finance,DDoS Attack,Poor Network Security,High,1661,9/9/2023,Not Mitigated
+SB0525,Micro,Manufacturing,Insider Threat,Weak Passwords,Low,36240,10/24/2023,Not Mitigated
+SB0526,Small,Healthcare,DDoS Attack,Poor Network Security,Low,28253,3/13/2024,Not Mitigated
+SB0527,Small,Healthcare,Data Breach,Unauthorized Access,Medium,27884,8/2/2023,Mitigated
+SB0528,Micro,Retail,Phishing Attack,Unauthorized Access,High,33854,8/23/2025,Not Mitigated
+SB0529,Micro,Education,Ransomware,Unpatched Vulnerabilities,Medium,11704,4/17/2025,Mitigated
+SB0530,Micro,Manufacturing,Phishing Attack,Weak Passwords,Low,39987,6/13/2023,In Progress
+SB0531,Small,Consulting,Password Compromise,Unpatched Vulnerabilities,Low,25527,9/29/2024,Not Mitigated
+SB0532,Micro,Healthcare,Ransomware,Unpatched Vulnerabilities,Critical,17322,8/2/2024,Not Mitigated
+SB0533,Small,Finance,Social Engineering,Misconfigured Systems,High,48517,9/8/2025,Not Mitigated
+SB0534,Small,Real Estate,Ransomware,Outdated Software,Low,7968,9/19/2023,In Progress
+SB0535,Small,Real Estate,Phishing Attack,Outdated Software,Critical,28518,10/6/2024,Mitigated
+SB0536,Micro,Manufacturing,Insider Threat,Poor Network Security,High,47364,12/4/2024,Mitigated
+SB0537,Micro,Education,Ransomware,Poor Network Security,Medium,28886,9/10/2023,Not Mitigated
+SB0538,Small,Education,Social Engineering,Misconfigured Systems,High,2700,9/3/2025,In Progress
+SB0539,Small,Hospitality,Social Engineering,Poor Network Security,High,29246,10/18/2024,In Progress
+SB0540,Micro,Logistics,Social Engineering,Outdated Software,Low,36468,6/1/2023,In Progress
+SB0541,Small,Healthcare,Phishing Attack,Unpatched Vulnerabilities,Low,24199,9/27/2025,In Progress
+SB0542,Micro,Education,Ransomware,Lack of Employee Training,High,45589,8/10/2024,In Progress
+SB0543,Small,Finance,Malware Infection,Unauthorized Access,Low,33115,6/21/2025,Mitigated
+SB0544,Micro,Manufacturing,Insider Threat,Lack of Employee Training,Low,6520,9/3/2023,Mitigated
+SB0545,Small,Consulting,Data Breach,Lack of Employee Training,Low,45278,3/10/2024,Mitigated
+SB0546,Micro,Hospitality,Ransomware,Outdated Software,Critical,37455,8/29/2024,Not Mitigated
+SB0547,Small,IT Services,Social Engineering,Lack of Employee Training,Critical,21929,6/24/2025,In Progress
+SB0548,Micro,Retail,Malware Infection,Misconfigured Systems,High,42605,3/10/2025,Not Mitigated
+SB0549,Micro,Consulting,Data Breach,Weak Passwords,Low,15955,9/8/2023,In Progress
+SB0550,Small,IT Services,Data Breach,Poor Network Security,Critical,45049,3/26/2025,Mitigated
+SB0551,Small,Real Estate,Password Compromise,Weak Passwords,High,14917,6/18/2023,Not Mitigated
+SB0552,Micro,Retail,Ransomware,Unpatched Vulnerabilities,Low,5757,4/23/2025,Mitigated
+SB0553,Small,Healthcare,Phishing Attack,Unauthorized Access,Medium,14045,6/21/2024,In Progress
+SB0554,Micro,Finance,Ransomware,Poor Network Security,Low,42680,3/26/2025,In Progress
+SB0555,Small,Retail,Malware Infection,Lack of Employee Training,Low,5733,5/12/2023,In Progress
+SB0556,Micro,Logistics,Data Breach,Unauthorized Access,Critical,31954,7/11/2025,Mitigated
+SB0557,Micro,IT Services,Ransomware,Poor Network Security,High,32135,11/18/2024,In Progress
+SB0558,Micro,Healthcare,Phishing Attack,Misconfigured Systems,High,8081,7/12/2024,Mitigated
+SB0559,Micro,Logistics,Password Compromise,Misconfigured Systems,Critical,42458,5/23/2023,Not Mitigated
+SB0560,Micro,Real Estate,Ransomware,Misconfigured Systems,Low,24501,7/1/2023,In Progress
+SB0561,Micro,Logistics,Insider Threat,Misconfigured Systems,Medium,22113,12/28/2024,In Progress
+SB0562,Small,Hospitality,Password Compromise,Lack of Employee Training,Low,35441,6/10/2025,In Progress
+SB0563,Small,Hospitality,Phishing Attack,Weak Passwords,Low,48086,3/5/2024,Not Mitigated
+SB0564,Small,Manufacturing,Malware Infection,Poor Network Security,Medium,25690,9/5/2023,In Progress
+SB0565,Micro,Consulting,Data Breach,Lack of Employee Training,Critical,44939,8/15/2024,Mitigated
+SB0566,Micro,Consulting,Ransomware,Misconfigured Systems,High,30345,4/15/2024,Mitigated
+SB0567,Micro,Healthcare,Phishing Attack,Unpatched Vulnerabilities,Critical,47313,11/6/2024,In Progress
+SB0568,Micro,Real Estate,Password Compromise,Weak Passwords,Critical,45571,11/5/2024,In Progress
+SB0569,Small,Education,Insider Threat,Unpatched Vulnerabilities,Low,27829,10/27/2024,Not Mitigated
+SB0570,Small,Hospitality,Phishing Attack,Unauthorized Access,High,36062,10/8/2023,Not Mitigated
+SB0571,Micro,Healthcare,DDoS Attack,Unpatched Vulnerabilities,High,4630,9/17/2024,Not Mitigated
+SB0572,Small,Education,Social Engineering,Unauthorized Access,Critical,48861,11/22/2024,In Progress
+SB0573,Small,Consulting,Insider Threat,Unauthorized Access,Medium,32870,1/9/2025,Not Mitigated
+SB0574,Micro,Manufacturing,Password Compromise,Misconfigured Systems,Critical,48221,11/15/2023,Not Mitigated
+SB0575,Small,Logistics,Malware Infection,Unauthorized Access,Medium,45942,1/22/2025,Mitigated
+SB0576,Micro,Hospitality,Data Breach,Outdated Software,High,4453,9/2/2024,Not Mitigated
+SB0577,Small,Healthcare,Password Compromise,Poor Network Security,Critical,38275,6/15/2024,Mitigated
+SB0578,Micro,Retail,Social Engineering,Poor Network Security,Low,44370,8/24/2025,Mitigated
+SB0579,Micro,Education,Malware Infection,Misconfigured Systems,Critical,39396,3/11/2025,Not Mitigated
+SB0580,Micro,Logistics,Ransomware,Outdated Software,High,9328,1/26/2024,Mitigated
+SB0581,Micro,Hospitality,Phishing Attack,Unpatched Vulnerabilities,Low,16534,3/31/2023,In Progress
+SB0582,Small,Consulting,DDoS Attack,Lack of Employee Training,Low,20744,11/21/2024,In Progress
+SB0583,Micro,Real Estate,Insider Threat,Unpatched Vulnerabilities,Medium,20389,9/15/2024,Not Mitigated
+SB0584,Micro,Education,Insider Threat,Lack of Employee Training,Low,37320,2/18/2023,In Progress
+SB0585,Micro,Consulting,Phishing Attack,Unauthorized Access,Low,36010,6/5/2025,Mitigated
+SB0586,Small,Hospitality,DDoS Attack,Weak Passwords,Critical,15665,2/11/2025,In Progress
+SB0587,Micro,Education,Phishing Attack,Lack of Employee Training,High,38865,9/8/2023,Not Mitigated
+SB0588,Small,Logistics,Ransomware,Weak Passwords,Medium,9640,4/21/2024,Not Mitigated
+SB0589,Micro,Hospitality,Social Engineering,Poor Network Security,Critical,35716,8/11/2023,Mitigated
+SB0590,Small,IT Services,Malware Infection,Weak Passwords,Low,26521,4/1/2023,Not Mitigated
+SB0591,Small,Healthcare,Password Compromise,Poor Network Security,Low,31049,1/2/2024,In Progress
+SB0592,Micro,Logistics,Insider Threat,Outdated Software,Medium,6618,3/27/2025,Not Mitigated
+SB0593,Small,Education,Ransomware,Outdated Software,High,38004,12/27/2023,Mitigated
+SB0594,Micro,Real Estate,Malware Infection,Misconfigured Systems,Medium,2920,2/5/2024,Not Mitigated
+SB0595,Micro,Consulting,Ransomware,Misconfigured Systems,Critical,44937,8/28/2024,In Progress
+SB0596,Micro,Retail,DDoS Attack,Unauthorized Access,Medium,5188,1/19/2024,Mitigated
+SB0597,Small,Consulting,Insider Threat,Lack of Employee Training,Low,13207,12/30/2024,In Progress
+SB0598,Small,Education,Password Compromise,Unauthorized Access,Critical,1238,6/4/2023,Mitigated
+SB0599,Micro,Consulting,Phishing Attack,Poor Network Security,Low,33972,9/3/2024,Not Mitigated
+SB0600,Micro,Healthcare,Phishing Attack,Unauthorized Access,High,11799,6/15/2025,Mitigated
+SB0601,Small,Hospitality,Malware Infection,Weak Passwords,Low,6552,8/21/2025,Mitigated
+SB0602,Micro,Retail,Password Compromise,Poor Network Security,Low,29916,7/9/2024,Not Mitigated
+SB0603,Micro,Finance,Social Engineering,Misconfigured Systems,Medium,5927,4/16/2025,In Progress
+SB0604,Micro,Education,Data Breach,Outdated Software,Low,28964,1/7/2025,Not Mitigated
+SB0605,Small,Manufacturing,DDoS Attack,Misconfigured Systems,Critical,12164,7/9/2025,Mitigated
+SB0606,Small,Finance,Malware Infection,Lack of Employee Training,Critical,38158,4/12/2025,Not Mitigated
+SB0607,Small,Consulting,Data Breach,Poor Network Security,High,20071,6/9/2023,Mitigated
+SB0608,Micro,Education,Ransomware,Poor Network Security,Critical,49409,7/13/2024,Not Mitigated
+SB0609,Micro,IT Services,DDoS Attack,Weak Passwords,Medium,7160,9/16/2023,Not Mitigated
+SB0610,Micro,Manufacturing,Ransomware,Lack of Employee Training,High,16810,12/4/2023,In Progress
+SB0611,Small,Retail,Social Engineering,Outdated Software,Critical,6126,2/14/2025,Mitigated
+SB0612,Micro,Real Estate,Password Compromise,Unpatched Vulnerabilities,Medium,31009,2/24/2025,In Progress
+SB0613,Micro,IT Services,Insider Threat,Poor Network Security,Critical,34584,1/21/2025,Mitigated
+SB0614,Micro,Finance,DDoS Attack,Poor Network Security,Critical,47182,1/6/2024,Not Mitigated
+SB0615,Micro,Hospitality,Data Breach,Weak Passwords,Low,26396,1/22/2025,Mitigated
+SB0616,Small,Healthcare,Social Engineering,Unauthorized Access,Critical,1192,5/8/2023,In Progress
+SB0617,Small,Real Estate,Insider Threat,Outdated Software,Critical,37413,8/19/2024,In Progress
+SB0618,Micro,IT Services,Phishing Attack,Misconfigured Systems,Medium,13816,5/29/2023,In Progress
+SB0619,Small,Hospitality,Data Breach,Lack of Employee Training,Medium,40082,2/23/2025,Mitigated
+SB0620,Small,Hospitality,Malware Infection,Poor Network Security,Low,33130,4/16/2023,In Progress
+SB0621,Micro,Education,Phishing Attack,Poor Network Security,Critical,41142,1/15/2025,In Progress
+SB0622,Micro,IT Services,Social Engineering,Misconfigured Systems,Low,37468,7/10/2025,In Progress
+SB0623,Small,Retail,Phishing Attack,Outdated Software,Critical,31698,6/6/2024,Not Mitigated
+SB0624,Micro,Consulting,Malware Infection,Unauthorized Access,High,11655,11/29/2024,Not Mitigated
+SB0625,Small,Manufacturing,DDoS Attack,Poor Network Security,High,48897,2/1/2025,Mitigated
+SB0626,Micro,Manufacturing,Phishing Attack,Outdated Software,Low,31075,7/6/2025,Mitigated
+SB0627,Small,Finance,Password Compromise,Misconfigured Systems,Low,10359,6/24/2023,In Progress
+SB0628,Micro,Finance,Data Breach,Weak Passwords,Low,37661,7/21/2023,Not Mitigated
+SB0629,Small,Manufacturing,Insider Threat,Unauthorized Access,Medium,40579,8/5/2025,In Progress
+SB0630,Small,Retail,Phishing Attack,Lack of Employee Training,Medium,43056,9/2/2023,In Progress
+SB0631,Small,Healthcare,Data Breach,Poor Network Security,Medium,34272,2/1/2024,Not Mitigated
+SB0632,Micro,Logistics,Ransomware,Outdated Software,Low,43581,12/9/2024,Not Mitigated
+SB0633,Small,Consulting,Data Breach,Weak Passwords,Critical,15671,10/16/2023,Not Mitigated
+SB0634,Small,Healthcare,Insider Threat,Lack of Employee Training,High,28048,10/2/2025,Mitigated
+SB0635,Micro,Education,Data Breach,Unpatched Vulnerabilities,Low,11738,7/9/2023,Mitigated
+SB0636,Micro,Logistics,Malware Infection,Outdated Software,Medium,26963,8/27/2023,In Progress
+SB0637,Small,Logistics,Social Engineering,Outdated Software,Medium,44954,5/27/2025,Mitigated
+SB0638,Small,IT Services,Insider Threat,Lack of Employee Training,Low,7773,2/24/2023,Not Mitigated
+SB0639,Micro,Retail,Social Engineering,Weak Passwords,Low,37584,8/10/2023,Not Mitigated
+SB0640,Micro,Retail,DDoS Attack,Unpatched Vulnerabilities,Medium,30894,7/11/2025,Mitigated
+SB0641,Micro,Logistics,Social Engineering,Misconfigured Systems,Critical,1717,7/8/2023,In Progress
+SB0642,Micro,IT Services,Ransomware,Weak Passwords,Medium,12676,4/2/2024,In Progress
+SB0643,Micro,Consulting,Malware Infection,Unauthorized Access,Medium,5434,12/3/2023,Mitigated
+SB0644,Small,Logistics,DDoS Attack,Poor Network Security,Low,38825,7/7/2024,In Progress
+SB0645,Micro,Real Estate,Data Breach,Lack of Employee Training,Critical,30100,5/10/2025,In Progress
+SB0646,Small,Finance,Insider Threat,Misconfigured Systems,Medium,5994,4/21/2025,In Progress
+SB0647,Small,Finance,Ransomware,Unpatched Vulnerabilities,Medium,5234,8/18/2025,Not Mitigated
+SB0648,Small,Healthcare,Malware Infection,Lack of Employee Training,High,4764,10/23/2024,Not Mitigated
+SB0649,Micro,Education,DDoS Attack,Lack of Employee Training,Low,44949,3/28/2025,Mitigated
+SB0650,Small,Finance,DDoS Attack,Weak Passwords,High,38405,2/26/2024,Not Mitigated
+SB0651,Small,Hospitality,Ransomware,Poor Network Security,High,35872,10/8/2023,In Progress
+SB0652,Micro,Healthcare,Password Compromise,Unauthorized Access,Medium,43215,12/18/2024,Not Mitigated
+SB0653,Small,Finance,Data Breach,Outdated Software,Low,24185,7/17/2025,Mitigated
+SB0654,Small,Education,Ransomware,Outdated Software,Critical,44442,11/22/2024,Not Mitigated
+SB0655,Micro,Retail,DDoS Attack,Lack of Employee Training,Medium,42153,1/1/2025,In Progress
+SB0656,Small,Retail,Phishing Attack,Poor Network Security,Critical,12999,11/16/2024,In Progress
+SB0657,Small,Consulting,Malware Infection,Unpatched Vulnerabilities,Critical,37487,10/14/2024,Mitigated
+SB0658,Small,Logistics,Ransomware,Unpatched Vulnerabilities,Low,3581,3/17/2025,Not Mitigated
+SB0659,Micro,Real Estate,Password Compromise,Misconfigured Systems,High,3763,7/3/2024,Not Mitigated
+SB0660,Micro,Retail,DDoS Attack,Weak Passwords,Low,28374,7/22/2025,Not Mitigated
+SB0661,Micro,IT Services,Data Breach,Poor Network Security,Critical,39759,9/22/2025,In Progress
+SB0662,Small,Finance,Social Engineering,Poor Network Security,Medium,11531,1/14/2024,Mitigated
+SB0663,Small,IT Services,DDoS Attack,Weak Passwords,Critical,26307,12/23/2024,Not Mitigated
+SB0664,Micro,Education,Data Breach,Unpatched Vulnerabilities,Medium,31835,12/30/2024,In Progress
+SB0665,Small,Retail,Ransomware,Unpatched Vulnerabilities,Medium,12064,1/4/2024,In Progress
+SB0666,Small,Real Estate,Data Breach,Unpatched Vulnerabilities,Low,12312,6/29/2025,In Progress
+SB0667,Micro,Education,Insider Threat,Lack of Employee Training,Critical,38548,6/28/2023,Not Mitigated
+SB0668,Micro,Hospitality,Insider Threat,Poor Network Security,High,37945,5/15/2025,Not Mitigated
+SB0669,Small,Hospitality,Insider Threat,Outdated Software,Critical,48937,1/14/2024,Not Mitigated
+SB0670,Small,IT Services,Password Compromise,Weak Passwords,Critical,7476,4/18/2024,Not Mitigated
+SB0671,Small,Logistics,Password Compromise,Unpatched Vulnerabilities,High,25565,7/7/2024,Not Mitigated
+SB0672,Micro,Healthcare,Phishing Attack,Misconfigured Systems,Low,3382,4/3/2025,Not Mitigated
+SB0673,Micro,Logistics,Password Compromise,Unpatched Vulnerabilities,Critical,23463,3/29/2024,Not Mitigated
+SB0674,Micro,Consulting,Social Engineering,Unpatched Vulnerabilities,Critical,46276,4/30/2025,Not Mitigated
+SB0675,Micro,Logistics,Ransomware,Unauthorized Access,Medium,34402,2/25/2024,Not Mitigated
+SB0676,Small,Consulting,DDoS Attack,Lack of Employee Training,Critical,27345,7/30/2025,In Progress
+SB0677,Micro,Consulting,DDoS Attack,Weak Passwords,High,45764,5/28/2025,Not Mitigated
+SB0678,Micro,Real Estate,Phishing Attack,Unauthorized Access,Medium,27946,10/17/2023,Mitigated
+SB0679,Micro,Retail,Password Compromise,Unauthorized Access,Low,15162,7/3/2023,In Progress
+SB0680,Micro,Real Estate,Social Engineering,Misconfigured Systems,Medium,47773,6/16/2024,Not Mitigated
+SB0681,Micro,Consulting,Data Breach,Poor Network Security,High,9397,8/21/2024,Mitigated
+SB0682,Small,Education,Phishing Attack,Misconfigured Systems,High,23335,10/24/2023,Not Mitigated
+SB0683,Small,Hospitality,Social Engineering,Poor Network Security,Medium,46095,10/10/2025,Mitigated
+SB0684,Micro,Consulting,Data Breach,Poor Network Security,Low,15394,3/1/2024,Mitigated
+SB0685,Small,Real Estate,Social Engineering,Weak Passwords,Medium,28197,6/26/2024,Mitigated
+SB0686,Micro,Education,Data Breach,Unpatched Vulnerabilities,Low,23010,5/2/2023,Mitigated
+SB0687,Micro,Real Estate,Malware Infection,Weak Passwords,Medium,25123,9/26/2023,In Progress
+SB0688,Small,Logistics,Social Engineering,Lack of Employee Training,High,23387,1/18/2024,In Progress
+SB0689,Small,Finance,DDoS Attack,Poor Network Security,Critical,3890,2/21/2023,Mitigated
+SB0690,Micro,IT Services,Insider Threat,Unauthorized Access,Critical,28769,9/22/2024,Not Mitigated
+SB0691,Micro,Healthcare,Password Compromise,Unpatched Vulnerabilities,Low,44626,4/29/2023,Mitigated
+SB0692,Micro,Real Estate,Data Breach,Outdated Software,Low,9026,10/19/2025,In Progress
+SB0693,Small,Healthcare,Malware Infection,Lack of Employee Training,Low,4306,11/17/2024,Not Mitigated
+SB0694,Micro,Manufacturing,Social Engineering,Weak Passwords,High,34665,3/23/2024,In Progress
+SB0695,Micro,Real Estate,DDoS Attack,Misconfigured Systems,Medium,10277,7/5/2023,In Progress
+SB0696,Micro,Finance,Insider Threat,Lack of Employee Training,High,43239,7/26/2024,Not Mitigated
+SB0697,Small,Healthcare,Data Breach,Lack of Employee Training,Critical,48664,10/25/2025,Mitigated
+SB0698,Micro,Consulting,Social Engineering,Unpatched Vulnerabilities,Low,49008,3/11/2024,Mitigated
+SB0699,Micro,Real Estate,Social Engineering,Lack of Employee Training,Medium,15683,12/30/2024,Mitigated
+SB0700,Small,Retail,Data Breach,Lack of Employee Training,Critical,1670,2/21/2024,Mitigated
+SB0701,Micro,IT Services,Phishing Attack,Outdated Software,Critical,24675,11/23/2024,Not Mitigated
+SB0702,Micro,Finance,Phishing Attack,Misconfigured Systems,Critical,18889,1/30/2024,Not Mitigated
+SB0703,Small,Healthcare,DDoS Attack,Misconfigured Systems,High,45535,12/10/2024,Not Mitigated
+SB0704,Micro,Finance,Insider Threat,Misconfigured Systems,Low,14006,4/30/2024,In Progress
+SB0705,Small,Education,Data Breach,Poor Network Security,Critical,49536,7/22/2024,Not Mitigated
+SB0706,Small,IT Services,DDoS Attack,Unauthorized Access,Low,27531,7/20/2023,Mitigated
+SB0707,Micro,Consulting,DDoS Attack,Misconfigured Systems,High,22639,7/23/2023,In Progress
+SB0708,Micro,Real Estate,Ransomware,Lack of Employee Training,Critical,17633,4/14/2024,Mitigated
+SB0709,Micro,Real Estate,Social Engineering,Lack of Employee Training,High,35660,11/27/2024,Mitigated
+SB0710,Micro,Real Estate,Password Compromise,Misconfigured Systems,High,4439,10/13/2024,Not Mitigated
+SB0711,Small,IT Services,Social Engineering,Unpatched Vulnerabilities,Low,33172,1/28/2024,Not Mitigated
+SB0712,Micro,Retail,Phishing Attack,Misconfigured Systems,Critical,36622,4/8/2024,Mitigated
+SB0713,Small,Manufacturing,Insider Threat,Lack of Employee Training,High,12577,8/18/2025,Mitigated
+SB0714,Micro,Hospitality,Social Engineering,Poor Network Security,Critical,12763,2/2/2024,In Progress
+SB0715,Micro,Logistics,Data Breach,Weak Passwords,Low,21176,5/23/2023,Not Mitigated
+SB0716,Micro,Healthcare,DDoS Attack,Weak Passwords,High,45386,6/17/2023,In Progress
+SB0717,Small,Retail,Data Breach,Misconfigured Systems,Low,25255,11/9/2023,In Progress
+SB0718,Micro,Consulting,Ransomware,Outdated Software,Critical,42003,6/15/2024,In Progress
+SB0719,Micro,Healthcare,Insider Threat,Misconfigured Systems,Critical,20996,3/24/2024,Mitigated
+SB0720,Micro,Real Estate,DDoS Attack,Unpatched Vulnerabilities,Low,36386,7/21/2023,In Progress
+SB0721,Micro,Finance,Data Breach,Misconfigured Systems,Medium,22062,2/21/2025,In Progress
+SB0722,Small,Consulting,Phishing Attack,Weak Passwords,High,36931,11/10/2024,Mitigated
+SB0723,Micro,Healthcare,Password Compromise,Lack of Employee Training,Critical,36710,6/23/2023,Not Mitigated
+SB0724,Small,Real Estate,Ransomware,Misconfigured Systems,Critical,35693,3/10/2023,Not Mitigated
+SB0725,Small,Healthcare,Insider Threat,Lack of Employee Training,High,36740,5/2/2025,In Progress
+SB0726,Small,Finance,Ransomware,Lack of Employee Training,Low,12705,8/28/2023,Mitigated
+SB0727,Small,Real Estate,Phishing Attack,Outdated Software,Low,44408,6/19/2024,Not Mitigated
+SB0728,Small,Manufacturing,Insider Threat,Lack of Employee Training,Low,29047,11/27/2023,In Progress
+SB0729,Small,Retail,Ransomware,Weak Passwords,Medium,11966,2/26/2024,In Progress
+SB0730,Micro,Education,Malware Infection,Poor Network Security,Medium,18374,10/20/2024,Mitigated
+SB0731,Small,Logistics,Phishing Attack,Poor Network Security,Critical,12138,8/26/2025,In Progress
+SB0732,Small,IT Services,Phishing Attack,Unauthorized Access,Low,16935,8/15/2024,Not Mitigated
+SB0733,Small,Logistics,Phishing Attack,Unpatched Vulnerabilities,High,46913,4/13/2024,Mitigated
+SB0734,Micro,Consulting,Malware Infection,Misconfigured Systems,Critical,1489,5/10/2024,Not Mitigated
+SB0735,Micro,Logistics,Malware Infection,Unpatched Vulnerabilities,High,45516,12/2/2024,Not Mitigated
+SB0736,Small,Real Estate,Data Breach,Weak Passwords,Critical,23260,9/29/2025,Not Mitigated
+SB0737,Micro,Manufacturing,DDoS Attack,Lack of Employee Training,Medium,27069,9/30/2025,In Progress
+SB0738,Small,Education,Password Compromise,Poor Network Security,Critical,20275,1/27/2025,In Progress
+SB0739,Small,Retail,Ransomware,Unpatched Vulnerabilities,Medium,37284,10/30/2023,Not Mitigated
+SB0740,Micro,Retail,Data Breach,Weak Passwords,Critical,40178,9/10/2023,Not Mitigated
+SB0741,Small,Finance,Ransomware,Poor Network Security,Low,33821,9/10/2023,Mitigated
+SB0742,Micro,IT Services,Password Compromise,Lack of Employee Training,High,17999,1/3/2024,Mitigated
+SB0743,Micro,Healthcare,DDoS Attack,Unpatched Vulnerabilities,Low,39712,5/8/2023,In Progress
+SB0744,Small,Manufacturing,Malware Infection,Poor Network Security,Critical,41172,7/23/2024,In Progress
+SB0745,Small,Healthcare,DDoS Attack,Misconfigured Systems,Critical,34722,11/29/2024,Mitigated
+SB0746,Micro,Education,Malware Infection,Misconfigured Systems,Critical,11625,6/18/2025,Not Mitigated
+SB0747,Small,Logistics,Password Compromise,Unauthorized Access,Medium,2629,10/13/2025,In Progress
+SB0748,Small,Retail,DDoS Attack,Unauthorized Access,High,11973,5/3/2025,Not Mitigated
+SB0749,Small,Education,Data Breach,Poor Network Security,High,7859,11/18/2024,Mitigated
+SB0750,Micro,Logistics,Insider Threat,Weak Passwords,Critical,42609,4/14/2024,In Progress
+SB0751,Micro,Retail,Data Breach,Misconfigured Systems,Critical,44307,12/2/2023,In Progress
+SB0752,Small,Logistics,Ransomware,Weak Passwords,Medium,46450,4/8/2025,Mitigated
+SB0753,Micro,IT Services,Data Breach,Weak Passwords,Low,37046,3/11/2025,In Progress
+SB0754,Micro,Manufacturing,Password Compromise,Poor Network Security,Low,22839,5/26/2025,Mitigated
+SB0755,Micro,Consulting,Phishing Attack,Weak Passwords,High,28216,9/7/2023,In Progress
+SB0756,Micro,Education,Ransomware,Misconfigured Systems,Medium,19945,9/20/2024,Mitigated
+SB0757,Micro,Education,DDoS Attack,Lack of Employee Training,Critical,7539,12/25/2024,In Progress
+SB0758,Small,Hospitality,Ransomware,Unauthorized Access,High,34625,10/25/2023,Not Mitigated
+SB0759,Small,Real Estate,Insider Threat,Lack of Employee Training,Medium,5886,4/12/2024,Not Mitigated
+SB0760,Small,IT Services,Malware Infection,Weak Passwords,Low,46713,5/15/2024,Not Mitigated
+SB0761,Micro,IT Services,DDoS Attack,Lack of Employee Training,Medium,8485,9/18/2024,In Progress
+SB0762,Micro,Healthcare,Social Engineering,Misconfigured Systems,Low,32455,4/7/2024,In Progress
+SB0763,Small,Logistics,Ransomware,Misconfigured Systems,Medium,47448,3/11/2024,Not Mitigated
+SB0764,Micro,Real Estate,DDoS Attack,Weak Passwords,High,17767,10/6/2025,Not Mitigated
+SB0765,Small,Manufacturing,DDoS Attack,Poor Network Security,Low,48165,10/11/2024,Mitigated
+SB0766,Small,Manufacturing,DDoS Attack,Lack of Employee Training,High,29453,10/28/2025,Mitigated
+SB0767,Small,IT Services,Malware Infection,Poor Network Security,High,11744,2/24/2023,Mitigated
+SB0768,Micro,Manufacturing,Social Engineering,Poor Network Security,Low,38102,8/29/2025,Not Mitigated
+SB0769,Micro,Hospitality,Password Compromise,Outdated Software,Low,13226,10/8/2024,Not Mitigated
+SB0770,Small,Education,Data Breach,Weak Passwords,Critical,28869,6/21/2023,Not Mitigated
+SB0771,Small,Finance,DDoS Attack,Unauthorized Access,Critical,23588,9/26/2023,Mitigated
+SB0772,Small,Consulting,Phishing Attack,Misconfigured Systems,Critical,14440,2/23/2025,In Progress
+SB0773,Small,Healthcare,Password Compromise,Misconfigured Systems,High,32709,9/6/2024,Not Mitigated
+SB0774,Micro,Logistics,Insider Threat,Weak Passwords,High,48788,9/13/2023,In Progress
+SB0775,Micro,Consulting,Malware Infection,Unpatched Vulnerabilities,Critical,23495,1/28/2024,In Progress
+SB0776,Small,Logistics,Ransomware,Unpatched Vulnerabilities,High,38019,7/13/2023,In Progress
+SB0777,Small,Retail,Malware Infection,Unpatched Vulnerabilities,High,45948,6/22/2025,Mitigated
+SB0778,Micro,Consulting,Ransomware,Unauthorized Access,Low,49908,10/21/2024,In Progress
+SB0779,Micro,Finance,Malware Infection,Misconfigured Systems,Low,1922,9/28/2024,Not Mitigated
+SB0780,Small,IT Services,Ransomware,Weak Passwords,High,28526,3/12/2025,Mitigated
+SB0781,Small,Hospitality,DDoS Attack,Misconfigured Systems,Critical,8957,2/24/2024,Not Mitigated
+SB0782,Small,Education,Data Breach,Poor Network Security,Medium,49564,5/10/2025,Not Mitigated
+SB0783,Micro,Education,Ransomware,Lack of Employee Training,Critical,34998,6/18/2024,Mitigated
+SB0784,Micro,Hospitality,Social Engineering,Lack of Employee Training,Medium,44395,9/7/2025,Not Mitigated
+SB0785,Micro,Real Estate,Ransomware,Misconfigured Systems,Critical,25031,4/1/2023,Not Mitigated
+SB0786,Small,Retail,Phishing Attack,Outdated Software,Low,11006,11/7/2025,Mitigated
+SB0787,Small,Logistics,Ransomware,Unauthorized Access,High,38701,9/16/2025,Not Mitigated
+SB0788,Micro,Finance,Phishing Attack,Unpatched Vulnerabilities,High,48063,8/19/2025,In Progress
+SB0789,Micro,Manufacturing,Insider Threat,Unauthorized Access,Low,26939,8/25/2025,Not Mitigated
+SB0790,Small,Consulting,DDoS Attack,Unauthorized Access,Medium,21324,3/6/2023,In Progress
+SB0791,Micro,Retail,Phishing Attack,Poor Network Security,Medium,23867,9/10/2023,Not Mitigated
+SB0792,Micro,Consulting,Data Breach,Unauthorized Access,Medium,1203,5/8/2023,Mitigated
+SB0793,Small,Finance,Password Compromise,Lack of Employee Training,Low,17544,12/16/2023,Mitigated
+SB0794,Micro,Healthcare,DDoS Attack,Poor Network Security,Medium,16899,9/6/2024,Not Mitigated
+SB0795,Small,Healthcare,Phishing Attack,Weak Passwords,Low,30063,4/7/2023,Mitigated
+SB0796,Small,Retail,DDoS Attack,Unauthorized Access,Critical,26344,4/27/2023,Not Mitigated
+SB0797,Small,IT Services,Social Engineering,Unauthorized Access,Critical,4748,9/7/2024,Mitigated
+SB0798,Small,Finance,DDoS Attack,Weak Passwords,Low,40486,10/16/2023,In Progress
+SB0799,Small,Finance,DDoS Attack,Unauthorized Access,High,2093,6/11/2025,Not Mitigated
+SB0800,Small,Hospitality,Insider Threat,Weak Passwords,Critical,16228,5/23/2024,In Progress
+SB0801,Small,IT Services,Data Breach,Poor Network Security,Medium,21884,12/4/2024,In Progress
+SB0802,Micro,Logistics,Malware Infection,Lack of Employee Training,Low,26183,4/24/2023,Not Mitigated
+SB0803,Small,Logistics,Malware Infection,Weak Passwords,Medium,17034,4/15/2024,In Progress
+SB0804,Small,Manufacturing,Phishing Attack,Outdated Software,Medium,6710,3/16/2023,Not Mitigated
+SB0805,Micro,Education,DDoS Attack,Weak Passwords,High,43500,5/9/2025,In Progress
+SB0806,Micro,Healthcare,Phishing Attack,Unauthorized Access,Medium,20259,2/25/2024,Not Mitigated
+SB0807,Micro,Logistics,Insider Threat,Unpatched Vulnerabilities,High,36959,7/2/2025,Not Mitigated
+SB0808,Small,IT Services,Insider Threat,Unpatched Vulnerabilities,Critical,34457,12/26/2024,Mitigated
+SB0809,Micro,Finance,Ransomware,Poor Network Security,Low,21143,8/6/2024,Not Mitigated
+SB0810,Small,Logistics,Social Engineering,Misconfigured Systems,Medium,3103,8/16/2023,Not Mitigated
+SB0811,Small,Finance,Insider Threat,Poor Network Security,Low,1365,7/23/2023,In Progress
+SB0812,Small,Logistics,Ransomware,Misconfigured Systems,Medium,47778,1/2/2024,Not Mitigated
+SB0813,Small,Healthcare,Data Breach,Unpatched Vulnerabilities,Low,45535,2/7/2024,Mitigated
+SB0814,Micro,Consulting,Phishing Attack,Unpatched Vulnerabilities,Medium,17103,10/29/2023,In Progress
+SB0815,Micro,Logistics,Password Compromise,Weak Passwords,Medium,33510,11/25/2023,In Progress
+SB0816,Small,IT Services,Data Breach,Lack of Employee Training,Medium,25476,12/13/2024,Mitigated
+SB0817,Small,Logistics,Insider Threat,Outdated Software,Medium,13742,9/24/2023,In Progress
+SB0818,Small,Education,Data Breach,Poor Network Security,Medium,13391,1/22/2025,In Progress
+SB0819,Micro,Healthcare,Data Breach,Unauthorized Access,Medium,37940,7/10/2024,In Progress
+SB0820,Small,IT Services,Social Engineering,Misconfigured Systems,Medium,29901,6/14/2025,In Progress
+SB0821,Small,Hospitality,Social Engineering,Unauthorized Access,Medium,33001,9/19/2025,Mitigated
+SB0822,Micro,IT Services,Social Engineering,Lack of Employee Training,Medium,16623,9/30/2024,Mitigated
+SB0823,Micro,Education,Data Breach,Misconfigured Systems,Low,3378,7/11/2025,In Progress
+SB0824,Small,Consulting,Insider Threat,Poor Network Security,High,22372,1/6/2024,In Progress
+SB0825,Micro,Healthcare,Password Compromise,Weak Passwords,Medium,45799,2/15/2025,Mitigated
+SB0826,Micro,Hospitality,DDoS Attack,Unauthorized Access,High,39437,4/8/2023,Mitigated
+SB0827,Small,Education,Data Breach,Lack of Employee Training,Medium,36503,7/20/2025,Mitigated
+SB0828,Micro,Education,Ransomware,Poor Network Security,Medium,31746,5/18/2024,In Progress
+SB0829,Small,Retail,Insider Threat,Unpatched Vulnerabilities,Low,28923,11/6/2023,In Progress
+SB0830,Micro,Healthcare,Data Breach,Unpatched Vulnerabilities,Critical,10867,11/8/2025,Not Mitigated
+SB0831,Small,IT Services,Password Compromise,Poor Network Security,Critical,42258,10/14/2023,Mitigated
+SB0832,Small,Finance,DDoS Attack,Poor Network Security,Low,34724,10/8/2025,In Progress
+SB0833,Small,Consulting,Social Engineering,Poor Network Security,High,10306,6/5/2024,Mitigated
+SB0834,Micro,Finance,Insider Threat,Misconfigured Systems,Critical,40391,9/5/2024,In Progress
+SB0835,Small,IT Services,Malware Infection,Poor Network Security,Low,15908,9/17/2024,Mitigated
+SB0836,Micro,IT Services,DDoS Attack,Unauthorized Access,Low,28081,11/10/2025,In Progress
+SB0837,Small,Healthcare,Ransomware,Lack of Employee Training,Critical,38228,12/20/2023,Not Mitigated
+SB0838,Small,IT Services,Data Breach,Misconfigured Systems,High,24386,6/25/2024,Not Mitigated
+SB0839,Micro,Retail,Password Compromise,Poor Network Security,Low,47754,4/17/2025,Mitigated
+SB0840,Small,Hospitality,Malware Infection,Outdated Software,Medium,46406,7/19/2023,In Progress
+SB0841,Small,IT Services,Password Compromise,Outdated Software,High,29302,7/16/2023,In Progress
+SB0842,Micro,Finance,Malware Infection,Lack of Employee Training,High,20212,4/25/2023,Mitigated
+SB0843,Small,IT Services,Insider Threat,Unpatched Vulnerabilities,Critical,36618,3/23/2023,In Progress
+SB0844,Small,Retail,Malware Infection,Weak Passwords,Critical,47067,1/5/2024,Mitigated
+SB0845,Small,Logistics,Ransomware,Weak Passwords,Medium,11698,9/4/2025,In Progress
+SB0846,Small,Logistics,Ransomware,Unpatched Vulnerabilities,Low,5594,7/29/2023,Mitigated
+SB0847,Micro,Education,Phishing Attack,Misconfigured Systems,Critical,26525,6/3/2023,In Progress
+SB0848,Micro,Consulting,Ransomware,Misconfigured Systems,Critical,15282,4/8/2025,Mitigated
+SB0849,Small,Manufacturing,DDoS Attack,Misconfigured Systems,High,15334,6/25/2025,In Progress
+SB0850,Micro,Hospitality,Malware Infection,Weak Passwords,Critical,30179,5/31/2023,Not Mitigated
+SB0851,Small,Real Estate,Ransomware,Outdated Software,Critical,7644,12/16/2023,In Progress
+SB0852,Micro,Education,Insider Threat,Weak Passwords,Critical,36618,7/28/2024,Mitigated
+SB0853,Small,Consulting,Password Compromise,Unauthorized Access,Critical,48701,5/11/2025,Not Mitigated
+SB0854,Small,Logistics,Social Engineering,Poor Network Security,High,33933,11/1/2024,In Progress
+SB0855,Small,Finance,Password Compromise,Misconfigured Systems,Medium,44469,9/13/2025,Not Mitigated
+SB0856,Small,Real Estate,Phishing Attack,Outdated Software,Medium,34687,6/1/2025,In Progress
+SB0857,Small,Consulting,Password Compromise,Lack of Employee Training,Low,42073,4/27/2024,Not Mitigated
+SB0858,Small,Consulting,Malware Infection,Lack of Employee Training,Critical,18375,6/28/2023,Mitigated
+SB0859,Micro,Education,Phishing Attack,Poor Network Security,High,49483,9/22/2025,In Progress
+SB0860,Small,Real Estate,Malware Infection,Outdated Software,Low,31926,4/13/2025,In Progress
+SB0861,Micro,Healthcare,Insider Threat,Weak Passwords,Low,37607,5/23/2024,Mitigated
+SB0862,Small,Manufacturing,Phishing Attack,Weak Passwords,Medium,18642,1/1/2025,Not Mitigated
+SB0863,Micro,Healthcare,Data Breach,Unauthorized Access,High,24993,5/17/2023,Mitigated
+SB0864,Micro,Real Estate,DDoS Attack,Unauthorized Access,High,45386,4/4/2024,Mitigated
+SB0865,Micro,Healthcare,DDoS Attack,Weak Passwords,High,47287,10/7/2024,Not Mitigated
+SB0866,Small,Retail,Malware Infection,Lack of Employee Training,Medium,22188,8/14/2023,Mitigated
+SB0867,Small,Logistics,Password Compromise,Misconfigured Systems,Medium,33596,5/2/2025,In Progress
+SB0868,Micro,Retail,Social Engineering,Lack of Employee Training,Medium,28772,9/27/2025,In Progress
+SB0869,Small,IT Services,Social Engineering,Unauthorized Access,Medium,31857,9/9/2025,In Progress
+SB0870,Micro,Healthcare,Data Breach,Poor Network Security,Medium,11776,5/15/2023,Mitigated
+SB0871,Small,IT Services,Phishing Attack,Weak Passwords,Critical,33835,4/18/2024,In Progress
+SB0872,Micro,Finance,Data Breach,Unauthorized Access,Critical,10788,10/3/2025,In Progress
+SB0873,Micro,Hospitality,Data Breach,Unauthorized Access,High,6660,5/1/2024,In Progress
+SB0874,Small,Finance,Password Compromise,Misconfigured Systems,Low,5478,5/7/2025,In Progress
+SB0875,Micro,Real Estate,Social Engineering,Weak Passwords,High,9210,3/17/2023,In Progress
+SB0876,Small,Consulting,Phishing Attack,Misconfigured Systems,Low,11922,9/10/2023,In Progress
+SB0877,Micro,Logistics,Insider Threat,Weak Passwords,Medium,37289,2/3/2025,Mitigated
+SB0878,Micro,Healthcare,Password Compromise,Misconfigured Systems,Low,34340,9/8/2023,In Progress
+SB0879,Small,Education,Data Breach,Lack of Employee Training,High,40850,7/4/2025,In Progress
+SB0880,Small,Hospitality,Data Breach,Poor Network Security,High,39163,3/9/2023,Not Mitigated
+SB0881,Small,Manufacturing,Insider Threat,Poor Network Security,Low,49175,6/12/2024,Mitigated
+SB0882,Micro,Manufacturing,Data Breach,Weak Passwords,Critical,19642,2/20/2024,Mitigated
+SB0883,Small,Manufacturing,Data Breach,Outdated Software,Medium,12094,1/28/2024,Mitigated
+SB0884,Micro,Healthcare,Data Breach,Unpatched Vulnerabilities,Medium,23423,2/20/2024,Mitigated
+SB0885,Micro,Manufacturing,DDoS Attack,Unauthorized Access,High,34418,11/5/2024,In Progress
+SB0886,Small,Retail,Password Compromise,Unauthorized Access,Critical,6741,4/20/2024,In Progress
+SB0887,Small,Hospitality,Ransomware,Weak Passwords,Low,47049,5/7/2024,Not Mitigated
+SB0888,Micro,Retail,Password Compromise,Misconfigured Systems,Medium,7838,3/26/2023,Not Mitigated
+SB0889,Micro,Consulting,Insider Threat,Outdated Software,Critical,4262,8/7/2025,Mitigated
+SB0890,Small,Hospitality,Data Breach,Lack of Employee Training,Medium,5996,11/18/2024,Not Mitigated
+SB0891,Small,Retail,Password Compromise,Misconfigured Systems,Critical,45594,9/16/2024,Not Mitigated
+SB0892,Small,Hospitality,DDoS Attack,Misconfigured Systems,Critical,23164,6/9/2023,Mitigated
+SB0893,Small,Consulting,Social Engineering,Weak Passwords,High,36595,2/15/2025,Mitigated
+SB0894,Small,IT Services,Insider Threat,Weak Passwords,Medium,31257,8/11/2024,Not Mitigated
+SB0895,Micro,Healthcare,Malware Infection,Unauthorized Access,Low,15211,12/11/2024,In Progress
+SB0896,Micro,Healthcare,Password Compromise,Weak Passwords,High,31453,1/27/2025,Not Mitigated
+SB0897,Micro,Manufacturing,Malware Infection,Weak Passwords,High,6232,4/24/2023,Not Mitigated
+SB0898,Micro,Finance,Data Breach,Weak Passwords,Low,3217,10/18/2023,In Progress
+SB0899,Small,Manufacturing,DDoS Attack,Unauthorized Access,High,25229,7/7/2023,In Progress
+SB0900,Small,Real Estate,DDoS Attack,Lack of Employee Training,Critical,15232,11/14/2024,Mitigated
+SB0901,Small,Retail,Password Compromise,Lack of Employee Training,Critical,26613,7/3/2023,Mitigated
+SB0902,Micro,Hospitality,Insider Threat,Unpatched Vulnerabilities,Medium,15026,5/26/2024,Not Mitigated
+SB0903,Micro,Finance,Insider Threat,Unpatched Vulnerabilities,Medium,29554,10/25/2023,In Progress
+SB0904,Small,Consulting,DDoS Attack,Weak Passwords,Low,31908,7/11/2024,Mitigated
+SB0905,Small,Real Estate,Insider Threat,Unpatched Vulnerabilities,Medium,20610,7/14/2025,Not Mitigated
+SB0906,Micro,Consulting,DDoS Attack,Unauthorized Access,Critical,47646,8/5/2025,In Progress
+SB0907,Micro,Healthcare,Password Compromise,Lack of Employee Training,Low,40605,6/8/2024,Not Mitigated
+SB0908,Small,Healthcare,Ransomware,Misconfigured Systems,Low,8031,6/6/2023,Mitigated
+SB0909,Small,Manufacturing,DDoS Attack,Lack of Employee Training,Medium,48574,10/12/2025,Mitigated
+SB0910,Micro,Retail,Malware Infection,Lack of Employee Training,Critical,26515,2/11/2024,In Progress
+SB0911,Small,Finance,Insider Threat,Unauthorized Access,Low,37484,9/1/2024,Not Mitigated
+SB0912,Small,Logistics,DDoS Attack,Unpatched Vulnerabilities,Critical,37182,11/9/2025,In Progress
+SB0913,Small,Real Estate,DDoS Attack,Misconfigured Systems,Critical,1570,12/9/2024,Mitigated
+SB0914,Micro,Real Estate,Password Compromise,Unauthorized Access,Critical,33254,9/9/2024,Mitigated
+SB0915,Micro,Manufacturing,Insider Threat,Weak Passwords,Medium,20288,3/12/2023,Not Mitigated
+SB0916,Micro,Healthcare,Ransomware,Poor Network Security,High,14288,1/29/2024,Not Mitigated
+SB0917,Micro,Manufacturing,Password Compromise,Lack of Employee Training,High,30877,5/26/2025,Not Mitigated
+SB0918,Micro,Hospitality,Ransomware,Poor Network Security,Low,19889,5/23/2023,In Progress
+SB0919,Micro,Finance,Social Engineering,Unauthorized Access,Critical,1917,11/25/2024,Not Mitigated
+SB0920,Micro,Retail,Password Compromise,Unauthorized Access,Medium,11066,5/27/2024,Not Mitigated
+SB0921,Small,IT Services,Insider Threat,Unauthorized Access,Critical,30504,9/4/2025,Mitigated
+SB0922,Small,Education,Phishing Attack,Poor Network Security,Critical,7982,6/22/2025,Mitigated
+SB0923,Small,Education,Insider Threat,Unauthorized Access,Medium,40104,1/16/2025,Not Mitigated
+SB0924,Small,Manufacturing,Insider Threat,Weak Passwords,High,19062,1/29/2025,Not Mitigated
+SB0925,Small,Hospitality,Ransomware,Unauthorized Access,Critical,17999,7/31/2024,Mitigated
+SB0926,Small,Finance,Ransomware,Outdated Software,Critical,10941,8/5/2023,Not Mitigated
+SB0927,Small,Logistics,Insider Threat,Unpatched Vulnerabilities,High,24470,11/1/2024,In Progress
+SB0928,Micro,Education,Insider Threat,Poor Network Security,Medium,46148,2/10/2025,In Progress
+SB0929,Micro,Finance,Insider Threat,Outdated Software,Low,22133,12/5/2023,In Progress
+SB0930,Small,Retail,Ransomware,Unauthorized Access,High,45435,11/15/2024,Not Mitigated
+SB0931,Small,Consulting,Insider Threat,Weak Passwords,Low,5529,2/3/2025,Mitigated
+SB0932,Micro,Hospitality,Insider Threat,Lack of Employee Training,Low,18519,8/15/2023,Not Mitigated
+SB0933,Small,Healthcare,Social Engineering,Misconfigured Systems,High,13192,11/15/2023,Not Mitigated
+SB0934,Small,Finance,Data Breach,Unpatched Vulnerabilities,Critical,9566,6/29/2023,Mitigated
+SB0935,Micro,Retail,Phishing Attack,Misconfigured Systems,Low,8226,1/19/2024,Mitigated
+SB0936,Small,Logistics,Malware Infection,Unauthorized Access,Low,38930,5/19/2025,Mitigated
+SB0937,Micro,IT Services,Phishing Attack,Unpatched Vulnerabilities,Medium,22259,1/22/2024,In Progress
+SB0938,Small,Healthcare,Data Breach,Unpatched Vulnerabilities,Critical,35087,4/17/2024,Not Mitigated
+SB0939,Micro,IT Services,Malware Infection,Weak Passwords,Low,2141,7/22/2025,Mitigated
+SB0940,Micro,Logistics,Password Compromise,Unpatched Vulnerabilities,Medium,5627,4/3/2023,Not Mitigated
+SB0941,Micro,Retail,Insider Threat,Poor Network Security,Critical,48269,11/2/2023,In Progress
+SB0942,Small,Education,Data Breach,Outdated Software,High,3690,7/27/2023,In Progress
+SB0943,Micro,IT Services,Social Engineering,Outdated Software,High,41091,6/10/2024,Mitigated
+SB0944,Small,Healthcare,Password Compromise,Outdated Software,Medium,4255,6/27/2023,Mitigated
+SB0945,Small,Manufacturing,Insider Threat,Poor Network Security,High,6213,3/27/2024,Not Mitigated
+SB0946,Small,Real Estate,Ransomware,Misconfigured Systems,Low,37876,9/17/2023,Mitigated
+SB0947,Small,Finance,DDoS Attack,Weak Passwords,Critical,20404,2/7/2024,Not Mitigated
+SB0948,Micro,Education,Data Breach,Unpatched Vulnerabilities,Low,26380,4/28/2025,Mitigated
+SB0949,Micro,IT Services,Ransomware,Poor Network Security,Low,26520,3/25/2023,Not Mitigated
+SB0950,Small,Consulting,Data Breach,Outdated Software,High,20173,1/27/2025,Not Mitigated
+SB0951,Small,Finance,Social Engineering,Unauthorized Access,Low,24989,3/16/2025,Not Mitigated
+SB0952,Micro,Manufacturing,Data Breach,Lack of Employee Training,High,43570,1/25/2024,Not Mitigated
+SB0953,Small,Logistics,Ransomware,Unpatched Vulnerabilities,Critical,25519,11/5/2024,In Progress
+SB0954,Micro,Real Estate,Social Engineering,Poor Network Security,Critical,23439,8/21/2024,Not Mitigated
+SB0955,Small,Retail,Malware Infection,Poor Network Security,Low,12413,6/11/2025,Mitigated
+SB0956,Small,Manufacturing,Phishing Attack,Weak Passwords,Medium,15995,6/22/2023,In Progress
+SB0957,Micro,Manufacturing,Insider Threat,Weak Passwords,High,24559,8/17/2023,In Progress
+SB0958,Small,Logistics,Data Breach,Poor Network Security,High,46351,5/1/2025,Not Mitigated
+SB0959,Micro,Hospitality,Insider Threat,Outdated Software,Low,24513,11/23/2023,In Progress
+SB0960,Small,Logistics,DDoS Attack,Lack of Employee Training,High,6021,4/19/2023,Not Mitigated
+SB0961,Small,Hospitality,Ransomware,Unpatched Vulnerabilities,High,33464,6/26/2024,Mitigated
+SB0962,Small,Hospitality,Insider Threat,Weak Passwords,Medium,22119,7/16/2024,Not Mitigated
+SB0963,Micro,Education,Ransomware,Unpatched Vulnerabilities,Medium,30299,12/12/2023,In Progress
+SB0964,Small,Education,Insider Threat,Outdated Software,Low,40350,9/16/2025,Mitigated
+SB0965,Small,Healthcare,Phishing Attack,Unpatched Vulnerabilities,Medium,47223,7/21/2023,Not Mitigated
+SB0966,Small,IT Services,Phishing Attack,Unauthorized Access,Low,26517,4/23/2025,Mitigated
+SB0967,Small,IT Services,Social Engineering,Weak Passwords,Critical,14117,10/10/2025,Mitigated
+SB0968,Micro,Retail,Phishing Attack,Outdated Software,Low,23250,3/16/2023,In Progress
+SB0969,Micro,IT Services,Social Engineering,Outdated Software,Critical,19950,9/8/2024,Mitigated
+SB0970,Small,Education,Phishing Attack,Lack of Employee Training,Low,18359,7/19/2025,In Progress
+SB0971,Micro,Healthcare,Phishing Attack,Lack of Employee Training,High,24596,6/26/2024,Mitigated
+SB0972,Small,Healthcare,Phishing Attack,Unauthorized Access,Medium,26530,7/23/2024,Not Mitigated
+SB0973,Small,Hospitality,Ransomware,Outdated Software,Critical,2262,7/15/2023,Mitigated
+SB0974,Small,Logistics,Data Breach,Misconfigured Systems,Low,41150,4/29/2025,Not Mitigated
+SB0975,Micro,Retail,Social Engineering,Outdated Software,Medium,23615,2/25/2023,Not Mitigated
+SB0976,Micro,Hospitality,Insider Threat,Lack of Employee Training,Low,4327,4/1/2023,Mitigated
+SB0977,Micro,Logistics,Phishing Attack,Misconfigured Systems,Medium,30768,3/12/2023,Not Mitigated
+SB0978,Micro,IT Services,Ransomware,Weak Passwords,Medium,29850,2/23/2023,Mitigated
+SB0979,Micro,Hospitality,Ransomware,Weak Passwords,Low,43788,2/20/2023,Mitigated
+SB0980,Micro,Finance,Ransomware,Unpatched Vulnerabilities,Critical,17848,2/25/2024,Not Mitigated
+SB0981,Micro,IT Services,Social Engineering,Poor Network Security,Critical,47830,4/12/2024,Not Mitigated
+SB0982,Micro,Logistics,Data Breach,Lack of Employee Training,High,40542,3/4/2023,In Progress
+SB0983,Micro,Retail,Social Engineering,Poor Network Security,Medium,16160,12/7/2024,Not Mitigated
+SB0984,Small,Logistics,Insider Threat,Misconfigured Systems,High,34998,9/2/2024,In Progress
+SB0985,Micro,Hospitality,Data Breach,Lack of Employee Training,High,28230,5/26/2024,Not Mitigated
+SB0986,Micro,Hospitality,Malware Infection,Unauthorized Access,Low,10076,10/30/2025,Mitigated
+SB0987,Micro,Manufacturing,Password Compromise,Outdated Software,Low,4805,4/17/2025,Not Mitigated
+SB0988,Micro,Retail,Ransomware,Unauthorized Access,Low,32085,6/8/2025,Mitigated
+SB0989,Micro,Consulting,Social Engineering,Misconfigured Systems,Medium,15715,3/2/2023,Mitigated
+SB0990,Micro,IT Services,Malware Infection,Lack of Employee Training,Low,6750,11/13/2025,Mitigated
+SB0991,Micro,Healthcare,DDoS Attack,Misconfigured Systems,Low,49395,10/7/2023,In Progress
+SB0992,Micro,Retail,Social Engineering,Outdated Software,Medium,14232,7/29/2023,Not Mitigated
+SB0993,Micro,Healthcare,Phishing Attack,Weak Passwords,Medium,36903,12/23/2023,Mitigated
+SB0994,Micro,Retail,Password Compromise,Weak Passwords,Critical,7953,1/26/2024,Mitigated
+SB0995,Micro,Retail,Phishing Attack,Misconfigured Systems,Low,33093,3/12/2025,In Progress
+SB0996,Small,Logistics,Data Breach,Poor Network Security,Low,26500,4/29/2023,Not Mitigated
+SB0997,Small,Retail,Password Compromise,Lack of Employee Training,Low,23418,1/13/2024,Not Mitigated
+SB0998,Micro,Manufacturing,Social Engineering,Lack of Employee Training,Critical,35314,5/17/2025,In Progress
+SB0999,Micro,Consulting,Insider Threat,Weak Passwords,Low,49225,1/22/2025,In Progress
+SB1000,Small,Hospitality,Malware Infection,Unpatched Vulnerabilities,Critical,23449,11/20/2023,Not Mitigated
